@@ -1,0 +1,57 @@
+{
+  "service_name": "my-miner",
+  "poll_interval_s": 15,
+  "log_file": "/var/log/miner-watchdog/watchdog.log",
+  "state_file": "/var/lib/miner-watchdog/state.json",
+  "dry_run": false,
+  "stop_command": null,
+
+  "webhook": {
+    "url_env": "WATCHDOG_WEBHOOK_URL",
+    "timeout_s": 10,
+    "format": "generic"
+  },
+
+  "balance": {
+    "enabled": true,
+    "url": "https://api.example-llm-provider.com/user/balance",
+    "api_key_env": "MINER_API_KEY",
+    "api_key_file": null,
+    "auth_header": "Authorization",
+    "auth_prefix": "Bearer ",
+    "json_path": "balance_infos.0.total_balance",
+    "poll_interval_s": 60,
+    "timeout_s": 15,
+    "max_consecutive_read_failures": 5
+  },
+
+  "limits": {
+    "start_balance": null,
+    "hard_spend_cap": 5.0,
+    "balance_floor": 1.0,
+    "max_single_poll_drop": 1.0,
+    "max_service_restarts": 2,
+    "max_consecutive_errors": 5,
+    "max_tasks": null,
+    "cutoff_utc": null,
+    "stop_if_service_inactive": true,
+    "stop_on_corrupt_output": true
+  },
+
+  "records": {
+    "submissions_log": "/var/log/my-miner/submissions.jsonl",
+    "metrics_log": "/var/log/my-miner/metrics.jsonl",
+    "since_utc": null,
+    "timestamp_field": "ts_utc",
+    "task_id_field": "task_id",
+    "status_field": "submission_status",
+    "valid_statuses": ["submitted_valid", "submitted", "ok", "success"],
+    "error_statuses": ["failed", "error", "timeout", "timeout_no_submission"],
+    "corrupt_statuses": ["corrupt", "aborted_corrupt_patch", "invalid_output"],
+    "returned_marker_field": "submission_sha256",
+    "problem_fields": ["local_check_problem"],
+    "required_true_fields": [],
+    "required_present_fields": [],
+    "parse_error_is_corrupt": true
+  }
+}

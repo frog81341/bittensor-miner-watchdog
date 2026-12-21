@@ -1,0 +1,32 @@
+[Unit]
+Description=Bittensor miner watchdog (API spend cap, balance floor, circuit breakers)
+Documentation=https://github.com/frog81341/bittensor-miner-watchdog
+After=network-online.target
+Wants=network-online.target
+# Bind the watchdog lifetime to the miner it protects (adjust to your miner unit).
+BindsTo=my-miner.service
+After=my-miner.service
+
+[Service]
+Type=simple
+# Secrets are provided via environment file, never inside config.json.
+# /etc/miner-watchdog/watchdog.env (chmod 600):
+#   MINER_API_KEY=...
+#   WATCHDOG_WEBHOOK_URL=https://...
+EnvironmentFile=-/etc/miner-watchdog/watchdog.env
+ExecStartPre=/usr/bin/python3 /opt/miner-watchdog/watchdog.py --config /etc/miner-watchdog/config.json --check
+ExecStart=/usr/bin/python3 /opt/miner-watchdog/watchdog.py --config /etc/miner-watchdog/config.json
+Restart=on-failure
+RestartSec=10
+# Exit code 2 means the watchdog intentionally hard-stopped the miner; do not restart it.
+RestartPreventExitStatus=2
+SuccessExitStatus=0 2
+StateDirectory=miner-watchdog
+LogsDirectory=miner-watchdog
+NoNewPrivileges=true
+ProtectSystem=full
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
