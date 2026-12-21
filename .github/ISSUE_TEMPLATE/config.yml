@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private inquiry by email
+    url: mailto:frog3688@proton.me
+    about: For setup / monitoring questions you prefer not to post publicly (Frog Builds).
+  - name: Questions & deployment discussion
+    url: https://github.com/frog81341/bittensor-miner-watchdog/discussions
+    about: Ask questions or share how you run the watchdog.

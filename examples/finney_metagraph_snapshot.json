@@ -1,0 +1,6557 @@
+{
+ "network": "finney",
+ "endpoint": "wss://entrypoint-finney.opentensor.ai:443 (public)",
+ "captured_at_utc": "2026-12-21T23:56:56+00:00",
+ "block": 9774413,
+ "subnets": {
+  "1": {
+   "name": "Apex",
+   "block": 9774413,
+   "uids_total": 256,
+   "validators": 11,
+   "miners": [
+    {
+     "uid": 0,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9598760,
+     "block_at_registration": 9598760,
+     "pruning_score": null
+    },
+    {
+     "uid": 1,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9646778,
+     "block_at_registration": 9646778,
+     "pruning_score": null
+    },
+    {
+     "uid": 2,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491886,
+     "block_at_registration": 9491886,
+     "pruning_score": null
+    },
+    {
+     "uid": 3,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9480159,
+     "block_at_registration": 9480159,
+     "pruning_score": null
+    },
+    {
+     "uid": 4,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9513395,
+     "block_at_registration": 9513395,
+     "pruning_score": null
+    },
+    {
+     "uid": 5,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563404,
+     "block_at_registration": 9563404,
+     "pruning_score": null
+    },
+    {
+     "uid": 6,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9518410,
+     "block_at_registration": 9518410,
+     "pruning_score": null
+    },
+    {
+     "uid": 7,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9490154,
+     "block_at_registration": 9490154,
+     "pruning_score": null
+    },
+    {
+     "uid": 8,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9506836,
+     "block_at_registration": 9506836,
+     "pruning_score": null
+    },
+    {
+     "uid": 9,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9548523,
+     "block_at_registration": 9548523,
+     "pruning_score": null
+    },
+    {
+     "uid": 10,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489075,
+     "block_at_registration": 9489075,
+     "pruning_score": null
+    },
+    {
+     "uid": 11,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655625,
+     "block_at_registration": 9655625,
+     "pruning_score": null
+    },
+    {
+     "uid": 12,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9708495,
+     "block_at_registration": 9708495,
+     "pruning_score": null
+    },
+    {
+     "uid": 13,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9494545,
+     "block_at_registration": 9494545,
+     "pruning_score": null
+    },
+    {
+     "uid": 14,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9570725,
+     "block_at_registration": 9570725,
+     "pruning_score": null
+    },
+    {
+     "uid": 15,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9598759,
+     "block_at_registration": 9598759,
+     "pruning_score": null
+    },
+    {
+     "uid": 16,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9574541,
+     "block_at_registration": 9574541,
+     "pruning_score": null
+    },
+    {
+     "uid": 17,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606052,
+     "block_at_registration": 9606052,
+     "pruning_score": null
+    },
+    {
+     "uid": 18,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9720623,
+     "block_at_registration": 9720623,
+     "pruning_score": null
+    },
+    {
+     "uid": 19,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655628,
+     "block_at_registration": 9655628,
+     "pruning_score": null
+    },
+    {
+     "uid": 20,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606053,
+     "block_at_registration": 9606053,
+     "pruning_score": null
+    },
+    {
+     "uid": 21,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9700979,
+     "block_at_registration": 9700979,
+     "pruning_score": null
+    },
+    {
+     "uid": 22,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9529432,
+     "block_at_registration": 9529432,
+     "pruning_score": null
+    },
+    {
+     "uid": 23,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9548280,
+     "block_at_registration": 9548280,
+     "pruning_score": null
+    },
+    {
+     "uid": 24,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9684608,
+     "block_at_registration": 9684608,
+     "pruning_score": null
+    },
+    {
+     "uid": 25,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9569545,
+     "block_at_registration": 9569545,
+     "pruning_score": null
+    },
+    {
+     "uid": 27,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9503969,
+     "block_at_registration": 9503969,
+     "pruning_score": null
+    },
+    {
+     "uid": 28,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9756531,
+     "block_at_registration": 9756531,
+     "pruning_score": null
+    },
+    {
+     "uid": 29,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9682340,
+     "block_at_registration": 9682340,
+     "pruning_score": null
+    },
+    {
+     "uid": 31,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9548764,
+     "block_at_registration": 9548764,
+     "pruning_score": null
+    },
+    {
+     "uid": 32,
+     "incentive": 0.098955,
+     "emission": 4.01691,
+     "consensus": 0.099138,
+     "last_update": 9461866,
+     "block_at_registration": 9461866,
+     "pruning_score": null
+    },
+    {
+     "uid": 33,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9628895,
+     "block_at_registration": 9628895,
+     "pruning_score": null
+    },
+    {
+     "uid": 34,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9488190,
+     "block_at_registration": 9488190,
+     "pruning_score": null
+    },
+    {
+     "uid": 35,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9503222,
+     "block_at_registration": 9503222,
+     "pruning_score": null
+    },
+    {
+     "uid": 36,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9772164,
+     "block_at_registration": 9772164,
+     "pruning_score": null
+    },
+    {
+     "uid": 37,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9494511,
+     "block_at_registration": 9494511,
+     "pruning_score": null
+    },
+    {
+     "uid": 38,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9598758,
+     "block_at_registration": 9598758,
+     "pruning_score": null
+    },
+    {
+     "uid": 39,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9699948,
+     "block_at_registration": 9699948,
+     "pruning_score": null
+    },
+    {
+     "uid": 40,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489071,
+     "block_at_registration": 9489071,
+     "pruning_score": null
+    },
+    {
+     "uid": 41,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9586247,
+     "block_at_registration": 9586247,
+     "pruning_score": null
+    },
+    {
+     "uid": 42,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9619796,
+     "block_at_registration": 9619796,
+     "pruning_score": null
+    },
+    {
+     "uid": 43,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9597527,
+     "block_at_registration": 9597527,
+     "pruning_score": null
+    },
+    {
+     "uid": 44,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489073,
+     "block_at_registration": 9489073,
+     "pruning_score": null
+    },
+    {
+     "uid": 45,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9701092,
+     "block_at_registration": 9701092,
+     "pruning_score": null
+    },
+    {
+     "uid": 46,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9682701,
+     "block_at_registration": 9682701,
+     "pruning_score": null
+    },
+    {
+     "uid": 47,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491679,
+     "block_at_registration": 9491679,
+     "pruning_score": null
+    },
+    {
+     "uid": 48,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9684904,
+     "block_at_registration": 9684904,
+     "pruning_score": null
+    },
+    {
+     "uid": 49,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9573218,
+     "block_at_registration": 9573218,
+     "pruning_score": null
+    },
+    {
+     "uid": 50,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9658767,
+     "block_at_registration": 9658767,
+     "pruning_score": null
+    },
+    {
+     "uid": 51,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9700608,
+     "block_at_registration": 9700608,
+     "pruning_score": null
+    },
+    {
+     "uid": 53,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9685450,
+     "block_at_registration": 9685450,
+     "pruning_score": null
+    },
+    {
+     "uid": 54,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9506849,
+     "block_at_registration": 9506849,
+     "pruning_score": null
+    },
+    {
+     "uid": 55,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9598113,
+     "block_at_registration": 9598113,
+     "pruning_score": null
+    },
+    {
+     "uid": 56,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9715820,
+     "block_at_registration": 9715820,
+     "pruning_score": null
+    },
+    {
+     "uid": 57,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9503390,
+     "block_at_registration": 9503390,
+     "pruning_score": null
+    },
+    {
+     "uid": 58,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606736,
+     "block_at_registration": 9606736,
+     "pruning_score": null
+    },
+    {
+     "uid": 59,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9624635,
+     "block_at_registration": 9624635,
+     "pruning_score": null
+    },
+    {
+     "uid": 60,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9735535,
+     "block_at_registration": 9735535,
+     "pruning_score": null
+    },
+    {
+     "uid": 61,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9627273,
+     "block_at_registration": 9627273,
+     "pruning_score": null
+    },
+    {
+     "uid": 62,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9628896,
+     "block_at_registration": 9628896,
+     "pruning_score": null
+    },
+    {
+     "uid": 63,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491687,
+     "block_at_registration": 9491687,
+     "pruning_score": null
+    },
+    {
+     "uid": 64,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9773243,
+     "block_at_registration": 9773243,
+     "pruning_score": null
+    },
+    {
+     "uid": 66,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9574845,
+     "block_at_registration": 9574845,
+     "pruning_score": null
+    },
+    {
+     "uid": 67,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9448225,
+     "block_at_registration": 9448225,
+     "pruning_score": null
+    },
+    {
+     "uid": 68,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491880,
+     "block_at_registration": 9491880,
+     "pruning_score": null
+    },
+    {
+     "uid": 69,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9453120,
+     "block_at_registration": 9453120,
+     "pruning_score": null
+    },
+    {
+     "uid": 70,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9460295,
+     "block_at_registration": 9460295,
+     "pruning_score": null
+    },
+    {
+     "uid": 71,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655622,
+     "block_at_registration": 9655622,
+     "pruning_score": null
+    },
+    {
+     "uid": 72,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606051,
+     "block_at_registration": 9606051,
+     "pruning_score": null
+    },
+    {
+     "uid": 73,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9642413,
+     "block_at_registration": 9642413,
+     "pruning_score": null
+    },
+    {
+     "uid": 74,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9626128,
+     "block_at_registration": 9626128,
+     "pruning_score": null
+    },
+    {
+     "uid": 75,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9480130,
+     "block_at_registration": 9480130,
+     "pruning_score": null
+    },
+    {
+     "uid": 76,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9488189,
+     "block_at_registration": 9488189,
+     "pruning_score": null
+    },
+    {
+     "uid": 77,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9598111,
+     "block_at_registration": 9598111,
+     "pruning_score": null
+    },
+    {
+     "uid": 78,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9729008,
+     "block_at_registration": 9729008,
+     "pruning_score": null
+    },
+    {
+     "uid": 79,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9628021,
+     "block_at_registration": 9628021,
+     "pruning_score": null
+    },
+    {
+     "uid": 80,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9609401,
+     "block_at_registration": 9609401,
+     "pruning_score": null
+    },
+    {
+     "uid": 81,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9456521,
+     "block_at_registration": 9456521,
+     "pruning_score": null
+    },
+    {
+     "uid": 82,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9597091,
+     "block_at_registration": 9597091,
+     "pruning_score": null
+    },
+    {
+     "uid": 83,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9548599,
+     "block_at_registration": 9548599,
+     "pruning_score": null
+    },
+    {
+     "uid": 84,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9503712,
+     "block_at_registration": 9503712,
+     "pruning_score": null
+    },
+    {
+     "uid": 85,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9689930,
+     "block_at_registration": 9689930,
+     "pruning_score": null
+    },
+    {
+     "uid": 86,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489647,
+     "block_at_registration": 9489647,
+     "pruning_score": null
+    },
+    {
+     "uid": 87,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9634368,
+     "block_at_registration": 9634368,
+     "pruning_score": null
+    },
+    {
+     "uid": 88,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9637357,
+     "block_at_registration": 9637357,
+     "pruning_score": null
+    },
+    {
+     "uid": 89,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9620389,
+     "block_at_registration": 9620389,
+     "pruning_score": null
+    },
+    {
+     "uid": 90,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9700988,
+     "block_at_registration": 9700988,
+     "pruning_score": null
+    },
+    {
+     "uid": 91,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9734081,
+     "block_at_registration": 9734081,
+     "pruning_score": null
+    },
+    {
+     "uid": 92,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9682349,
+     "block_at_registration": 9682349,
+     "pruning_score": null
+    },
+    {
+     "uid": 93,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9635362,
+     "block_at_registration": 9635362,
+     "pruning_score": null
+    },
+    {
+     "uid": 94,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9685084,
+     "block_at_registration": 9685084,
+     "pruning_score": null
+    },
+    {
+     "uid": 95,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9493577,
+     "block_at_registration": 9493577,
+     "pruning_score": null
+    },
+    {
+     "uid": 96,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9494531,
+     "block_at_registration": 9494531,
+     "pruning_score": null
+    },
+    {
+     "uid": 97,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9642421,
+     "block_at_registration": 9642421,
+     "pruning_score": null
+    },
+    {
+     "uid": 98,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489074,
+     "block_at_registration": 9489074,
+     "pruning_score": null
+    },
+    {
+     "uid": 99,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9500656,
+     "block_at_registration": 9500656,
+     "pruning_score": null
+    },
+    {
+     "uid": 100,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9570165,
+     "block_at_registration": 9570165,
+     "pruning_score": null
+    },
+    {
+     "uid": 101,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9634364,
+     "block_at_registration": 9634364,
+     "pruning_score": null
+    },
+    {
+     "uid": 102,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606063,
+     "block_at_registration": 9606063,
+     "pruning_score": null
+    },
+    {
+     "uid": 103,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9515657,
+     "block_at_registration": 9515657,
+     "pruning_score": null
+    },
+    {
+     "uid": 104,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9624639,
+     "block_at_registration": 9624639,
+     "pruning_score": null
+    },
+    {
+     "uid": 105,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9623693,
+     "block_at_registration": 9623693,
+     "pruning_score": null
+    },
+    {
+     "uid": 106,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9579390,
+     "block_at_registration": 9579390,
+     "pruning_score": null
+    },
+    {
+     "uid": 107,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489641,
+     "block_at_registration": 9489641,
+     "pruning_score": null
+    },
+    {
+     "uid": 108,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9685164,
+     "block_at_registration": 9685164,
+     "pruning_score": null
+    },
+    {
+     "uid": 109,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9555053,
+     "block_at_registration": 9555053,
+     "pruning_score": null
+    },
+    {
+     "uid": 110,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9503076,
+     "block_at_registration": 9503076,
+     "pruning_score": null
+    },
+    {
+     "uid": 111,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9458201,
+     "block_at_registration": 9458201,
+     "pruning_score": null
+    },
+    {
+     "uid": 112,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9579992,
+     "block_at_registration": 9579992,
+     "pruning_score": null
+    },
+    {
+     "uid": 113,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9502369,
+     "block_at_registration": 9502369,
+     "pruning_score": null
+    },
+    {
+     "uid": 114,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9508349,
+     "block_at_registration": 9508349,
+     "pruning_score": null
+    },
+    {
+     "uid": 115,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9628899,
+     "block_at_registration": 9628899,
+     "pruning_score": null
+    },
+    {
+     "uid": 116,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9682348,
+     "block_at_registration": 9682348,
+     "pruning_score": null
+    },
+    {
+     "uid": 117,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563385,
+     "block_at_registration": 9563385,
+     "pruning_score": null
+    },
+    {
+     "uid": 118,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9487144,
+     "block_at_registration": 9487144,
+     "pruning_score": null
+    },
+    {
+     "uid": 119,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9573158,
+     "block_at_registration": 9573158,
+     "pruning_score": null
+    },
+    {
+     "uid": 120,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9639208,
+     "block_at_registration": 9639208,
+     "pruning_score": null
+    },
+    {
+     "uid": 121,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9642417,
+     "block_at_registration": 9642417,
+     "pruning_score": null
+    },
+    {
+     "uid": 122,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9649879,
+     "block_at_registration": 9649879,
+     "pruning_score": null
+    },
+    {
+     "uid": 123,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9685630,
+     "block_at_registration": 9685630,
+     "pruning_score": null
+    },
+    {
+     "uid": 124,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489076,
+     "block_at_registration": 9489076,
+     "pruning_score": null
+    },
+    {
+     "uid": 125,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9488186,
+     "block_at_registration": 9488186,
+     "pruning_score": null
+    },
+    {
+     "uid": 126,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9682953,
+     "block_at_registration": 9682953,
+     "pruning_score": null
+    },
+    {
+     "uid": 127,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9627817,
+     "block_at_registration": 9627817,
+     "pruning_score": null
+    },
+    {
+     "uid": 128,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655610,
+     "block_at_registration": 9655610,
+     "pruning_score": null
+    },
+    {
+     "uid": 129,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606057,
+     "block_at_registration": 9606057,
+     "pruning_score": null
+    },
+    {
+     "uid": 130,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9484878,
+     "block_at_registration": 9484878,
+     "pruning_score": null
+    },
+    {
+     "uid": 131,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9484755,
+     "block_at_registration": 9484755,
+     "pruning_score": null
+    },
+    {
+     "uid": 132,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9479276,
+     "block_at_registration": 9479276,
+     "pruning_score": null
+    },
+    {
+     "uid": 133,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655613,
+     "block_at_registration": 9655613,
+     "pruning_score": null
+    },
+    {
+     "uid": 134,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9647317,
+     "block_at_registration": 9647317,
+     "pruning_score": null
+    },
+    {
+     "uid": 135,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9521632,
+     "block_at_registration": 9521632,
+     "pruning_score": null
+    },
+    {
+     "uid": 136,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9480145,
+     "block_at_registration": 9480145,
+     "pruning_score": null
+    },
+    {
+     "uid": 137,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9646641,
+     "block_at_registration": 9646641,
+     "pruning_score": null
+    },
+    {
+     "uid": 139,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9484718,
+     "block_at_registration": 9484718,
+     "pruning_score": null
+    },
+    {
+     "uid": 140,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9519858,
+     "block_at_registration": 9519858,
+     "pruning_score": null
+    },
+    {
+     "uid": 141,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9748607,
+     "block_at_registration": 9748607,
+     "pruning_score": null
+    },
+    {
+     "uid": 142,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489652,
+     "block_at_registration": 9489652,
+     "pruning_score": null
+    },
+    {
+     "uid": 143,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9648802,
+     "block_at_registration": 9648802,
+     "pruning_score": null
+    },
+    {
+     "uid": 144,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491421,
+     "block_at_registration": 9491421,
+     "pruning_score": null
+    },
+    {
+     "uid": 145,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9501992,
+     "block_at_registration": 9501992,
+     "pruning_score": null
+    },
+    {
+     "uid": 146,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9635965,
+     "block_at_registration": 9635965,
+     "pruning_score": null
+    },
+    {
+     "uid": 147,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9490610,
+     "block_at_registration": 9490610,
+     "pruning_score": null
+    },
+    {
+     "uid": 148,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9548401,
+     "block_at_registration": 9548401,
+     "pruning_score": null
+    },
+    {
+     "uid": 149,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9532065,
+     "block_at_registration": 9532065,
+     "pruning_score": null
+    },
+    {
+     "uid": 150,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9678411,
+     "block_at_registration": 9678411,
+     "pruning_score": null
+    },
+    {
+     "uid": 151,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9634161,
+     "block_at_registration": 9634161,
+     "pruning_score": null
+    },
+    {
+     "uid": 152,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9538663,
+     "block_at_registration": 9538663,
+     "pruning_score": null
+    },
+    {
+     "uid": 153,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9627813,
+     "block_at_registration": 9627813,
+     "pruning_score": null
+    },
+    {
+     "uid": 154,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9624209,
+     "block_at_registration": 9624209,
+     "pruning_score": null
+    },
+    {
+     "uid": 155,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9518311,
+     "block_at_registration": 9518311,
+     "pruning_score": null
+    },
+    {
+     "uid": 156,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9701096,
+     "block_at_registration": 9701096,
+     "pruning_score": null
+    },
+    {
+     "uid": 157,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9479431,
+     "block_at_registration": 9479431,
+     "pruning_score": null
+    },
+    {
+     "uid": 158,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9707620,
+     "block_at_registration": 9707620,
+     "pruning_score": null
+    },
+    {
+     "uid": 159,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9641109,
+     "block_at_registration": 9641109,
+     "pruning_score": null
+    },
+    {
+     "uid": 160,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9701081,
+     "block_at_registration": 9701081,
+     "pruning_score": null
+    },
+    {
+     "uid": 161,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9627275,
+     "block_at_registration": 9627275,
+     "pruning_score": null
+    },
+    {
+     "uid": 162,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9700974,
+     "block_at_registration": 9700974,
+     "pruning_score": null
+    },
+    {
+     "uid": 163,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491226,
+     "block_at_registration": 9491226,
+     "pruning_score": null
+    },
+    {
+     "uid": 164,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9627815,
+     "block_at_registration": 9627815,
+     "pruning_score": null
+    },
+    {
+     "uid": 165,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9682756,
+     "block_at_registration": 9682756,
+     "pruning_score": null
+    },
+    {
+     "uid": 166,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9490345,
+     "block_at_registration": 9490345,
+     "pruning_score": null
+    },
+    {
+     "uid": 167,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9547428,
+     "block_at_registration": 9547428,
+     "pruning_score": null
+    },
+    {
+     "uid": 168,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9700964,
+     "block_at_registration": 9700964,
+     "pruning_score": null
+    },
+    {
+     "uid": 169,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606081,
+     "block_at_registration": 9606081,
+     "pruning_score": null
+    },
+    {
+     "uid": 170,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9627277,
+     "block_at_registration": 9627277,
+     "pruning_score": null
+    },
+    {
+     "uid": 171,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9700983,
+     "block_at_registration": 9700983,
+     "pruning_score": null
+    },
+    {
+     "uid": 172,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9635772,
+     "block_at_registration": 9635772,
+     "pruning_score": null
+    },
+    {
+     "uid": 173,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9620664,
+     "block_at_registration": 9620664,
+     "pruning_score": null
+    },
+    {
+     "uid": 174,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563465,
+     "block_at_registration": 9563465,
+     "pruning_score": null
+    },
+    {
+     "uid": 175,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9701087,
+     "block_at_registration": 9701087,
+     "pruning_score": null
+    },
+    {
+     "uid": 176,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9649850,
+     "block_at_registration": 9649850,
+     "pruning_score": null
+    },
+    {
+     "uid": 177,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9489072,
+     "block_at_registration": 9489072,
+     "pruning_score": null
+    },
+    {
+     "uid": 178,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655607,
+     "block_at_registration": 9655607,
+     "pruning_score": null
+    },
+    {
+     "uid": 179,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491675,
+     "block_at_registration": 9491675,
+     "pruning_score": null
+    },
+    {
+     "uid": 180,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9552130,
+     "block_at_registration": 9552130,
+     "pruning_score": null
+    },
+    {
+     "uid": 181,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563413,
+     "block_at_registration": 9563413,
+     "pruning_score": null
+    },
+    {
+     "uid": 182,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9598097,
+     "block_at_registration": 9598097,
+     "pruning_score": null
+    },
+    {
+     "uid": 183,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563754,
+     "block_at_registration": 9563754,
+     "pruning_score": null
+    },
+    {
+     "uid": 184,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9772162,
+     "block_at_registration": 9772162,
+     "pruning_score": null
+    },
+    {
+     "uid": 185,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9571412,
+     "block_at_registration": 9571412,
+     "pruning_score": null
+    },
+    {
+     "uid": 186,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9495909,
+     "block_at_registration": 9495909,
+     "pruning_score": null
+    },
+    {
+     "uid": 187,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563147,
+     "block_at_registration": 9563147,
+     "pruning_score": null
+    },
+    {
+     "uid": 188,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9503218,
+     "block_at_registration": 9503218,
+     "pruning_score": null
+    },
+    {
+     "uid": 189,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9692684,
+     "block_at_registration": 9692684,
+     "pruning_score": null
+    },
+    {
+     "uid": 190,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9488752,
+     "block_at_registration": 9488752,
+     "pruning_score": null
+    },
+    {
+     "uid": 191,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9766038,
+     "block_at_registration": 9766038,
+     "pruning_score": null
+    },
+    {
+     "uid": 192,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491416,
+     "block_at_registration": 9491416,
+     "pruning_score": null
+    },
+    {
+     "uid": 193,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9737027,
+     "block_at_registration": 9737027,
+     "pruning_score": null
+    },
+    {
+     "uid": 194,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9727640,
+     "block_at_registration": 9727640,
+     "pruning_score": null
+    },
+    {
+     "uid": 195,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9488191,
+     "block_at_registration": 9488191,
+     "pruning_score": null
+    },
+    {
+     "uid": 196,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9635529,
+     "block_at_registration": 9635529,
+     "pruning_score": null
+    },
+    {
+     "uid": 197,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563390,
+     "block_at_registration": 9563390,
+     "pruning_score": null
+    },
+    {
+     "uid": 198,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9677974,
+     "block_at_registration": 9677974,
+     "pruning_score": null
+    },
+    {
+     "uid": 199,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491889,
+     "block_at_registration": 9491889,
+     "pruning_score": null
+    },
+    {
+     "uid": 200,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9639204,
+     "block_at_registration": 9639204,
+     "pruning_score": null
+    },
+    {
+     "uid": 201,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9461586,
+     "block_at_registration": 9461586,
+     "pruning_score": null
+    },
+    {
+     "uid": 202,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9547711,
+     "block_at_registration": 9547711,
+     "pruning_score": null
+    },
+    {
+     "uid": 204,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9664198,
+     "block_at_registration": 9664198,
+     "pruning_score": null
+    },
+    {
+     "uid": 205,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9773248,
+     "block_at_registration": 9773248,
+     "pruning_score": null
+    },
+    {
+     "uid": 207,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9506813,
+     "block_at_registration": 9506813,
+     "pruning_score": null
+    },
+    {
+     "uid": 208,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9503226,
+     "block_at_registration": 9503226,
+     "pruning_score": null
+    },
+    {
+     "uid": 209,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491062,
+     "block_at_registration": 9491062,
+     "pruning_score": null
+    },
+    {
+     "uid": 210,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9639200,
+     "block_at_registration": 9639200,
+     "pruning_score": null
+    },
+    {
+     "uid": 211,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9725543,
+     "block_at_registration": 9725543,
+     "pruning_score": null
+    },
+    {
+     "uid": 212,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9697471,
+     "block_at_registration": 9697471,
+     "pruning_score": null
+    },
+    {
+     "uid": 213,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9634157,
+     "block_at_registration": 9634157,
+     "pruning_score": null
+    },
+    {
+     "uid": 214,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9750483,
+     "block_at_registration": 9750483,
+     "pruning_score": null
+    },
+    {
+     "uid": 215,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491883,
+     "block_at_registration": 9491883,
+     "pruning_score": null
+    },
+    {
+     "uid": 216,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9523430,
+     "block_at_registration": 9523430,
+     "pruning_score": null
+    },
+    {
+     "uid": 217,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9619537,
+     "block_at_registration": 9619537,
+     "pruning_score": null
+    },
+    {
+     "uid": 218,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9475504,
+     "block_at_registration": 9475504,
+     "pruning_score": null
+    },
+    {
+     "uid": 219,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9649865,
+     "block_at_registration": 9649865,
+     "pruning_score": null
+    },
+    {
+     "uid": 220,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606075,
+     "block_at_registration": 9606075,
+     "pruning_score": null
+    },
+    {
+     "uid": 221,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9630459,
+     "block_at_registration": 9630459,
+     "pruning_score": null
+    },
+    {
+     "uid": 222,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9685314,
+     "block_at_registration": 9685314,
+     "pruning_score": null
+    },
+    {
+     "uid": 223,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563399,
+     "block_at_registration": 9563399,
+     "pruning_score": null
+    },
+    {
+     "uid": 224,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9673508,
+     "block_at_registration": 9673508,
+     "pruning_score": null
+    },
+    {
+     "uid": 225,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9515654,
+     "block_at_registration": 9515654,
+     "pruning_score": null
+    },
+    {
+     "uid": 227,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9606070,
+     "block_at_registration": 9606070,
+     "pruning_score": null
+    },
+    {
+     "uid": 228,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9772163,
+     "block_at_registration": 9772163,
+     "pruning_score": null
+    },
+    {
+     "uid": 229,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9569348,
+     "block_at_registration": 9569348,
+     "pruning_score": null
+    },
+    {
+     "uid": 230,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9772208,
+     "block_at_registration": 9772208,
+     "pruning_score": null
+    },
+    {
+     "uid": 231,
+     "incentive": 0.19791,
+     "emission": 8.033485,
+     "consensus": 0.198291,
+     "last_update": 9563408,
+     "block_at_registration": 9563408,
+     "pruning_score": null
+    },
+    {
+     "uid": 232,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9684389,
+     "block_at_registration": 9684389,
+     "pruning_score": null
+    },
+    {
+     "uid": 233,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9484836,
+     "block_at_registration": 9484836,
+     "pruning_score": null
+    },
+    {
+     "uid": 234,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9598112,
+     "block_at_registration": 9598112,
+     "pruning_score": null
+    },
+    {
+     "uid": 235,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9628724,
+     "block_at_registration": 9628724,
+     "pruning_score": null
+    },
+    {
+     "uid": 236,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9563394,
+     "block_at_registration": 9563394,
+     "pruning_score": null
+    },
+    {
+     "uid": 237,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9514108,
+     "block_at_registration": 9514108,
+     "pruning_score": null
+    },
+    {
+     "uid": 238,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655616,
+     "block_at_registration": 9655616,
+     "pruning_score": null
+    },
+    {
+     "uid": 239,
+     "incentive": 0.15285,
+     "emission": 6.204348,
+     "consensus": 0.152728,
+     "last_update": 9715434,
+     "block_at_registration": 9715434,
+     "pruning_score": null
+    },
+    {
+     "uid": 240,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9700969,
+     "block_at_registration": 9700969,
+     "pruning_score": null
+    },
+    {
+     "uid": 241,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9631850,
+     "block_at_registration": 9631850,
+     "pruning_score": null
+    },
+    {
+     "uid": 242,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491683,
+     "block_at_registration": 9491683,
+     "pruning_score": null
+    },
+    {
+     "uid": 243,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9509585,
+     "block_at_registration": 9509585,
+     "pruning_score": null
+    },
+    {
+     "uid": 244,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9449695,
+     "block_at_registration": 9449695,
+     "pruning_score": null
+    },
+    {
+     "uid": 245,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9718057,
+     "block_at_registration": 9718057,
+     "pruning_score": null
+    },
+    {
+     "uid": 246,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9516636,
+     "block_at_registration": 9516636,
+     "pruning_score": null
+    },
+    {
+     "uid": 247,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9684770,
+     "block_at_registration": 9684770,
+     "pruning_score": null
+    },
+    {
+     "uid": 249,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9645735,
+     "block_at_registration": 9645735,
+     "pruning_score": null
+    },
+    {
+     "uid": 250,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9537173,
+     "block_at_registration": 9537173,
+     "pruning_score": null
+    },
+    {
+     "uid": 251,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9655619,
+     "block_at_registration": 9655619,
+     "pruning_score": null
+    },
+    {
+     "uid": 254,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9725869,
+     "block_at_registration": 9725869,
+     "pruning_score": null
+    },
+    {
+     "uid": 255,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9684532,
+     "block_at_registration": 9684532,
+     "pruning_score": null
+    }
+   ]
+  },
+  "51": {
+   "name": "lium.io",
+   "block": 9774413,
+   "uids_total": 256,
+   "validators": 11,
+   "miners": [
+    {
+     "uid": 0,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8346813,
+     "block_at_registration": 8346813,
+     "pruning_score": null
+    },
+    {
+     "uid": 1,
+     "incentive": 0.000534,
+     "emission": 0.08961,
+     "consensus": 0.000534,
+     "last_update": 9540046,
+     "block_at_registration": 9540046,
+     "pruning_score": null
+    },
+    {
+     "uid": 2,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 9542028,
+     "block_at_registration": 9542028,
+     "pruning_score": null
+    },
+    {
+     "uid": 4,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9231671,
+     "block_at_registration": 9231671,
+     "pruning_score": null
+    },
+    {
+     "uid": 5,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9544554,
+     "block_at_registration": 9544554,
+     "pruning_score": null
+    },
+    {
+     "uid": 6,
+     "incentive": 0.000443,
+     "emission": 0.074839,
+     "consensus": 0.000473,
+     "last_update": 9668179,
+     "block_at_registration": 9668179,
+     "pruning_score": null
+    },
+    {
+     "uid": 7,
+     "incentive": 0.002609,
+     "emission": 0.427859,
+     "consensus": 0.002609,
+     "last_update": 3976017,
+     "block_at_registration": 7979940,
+     "pruning_score": null
+    },
+    {
+     "uid": 8,
+     "incentive": 0.001892,
+     "emission": 0.311905,
+     "consensus": 0.001892,
+     "last_update": 9553187,
+     "block_at_registration": 9553187,
+     "pruning_score": null
+    },
+    {
+     "uid": 9,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8903352,
+     "block_at_registration": 8903352,
+     "pruning_score": null
+    },
+    {
+     "uid": 10,
+     "incentive": 0.000702,
+     "emission": 0.117345,
+     "consensus": 0.000702,
+     "last_update": 9626413,
+     "block_at_registration": 9626413,
+     "pruning_score": null
+    },
+    {
+     "uid": 11,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 9699360,
+     "block_at_registration": 9699360,
+     "pruning_score": null
+    },
+    {
+     "uid": 12,
+     "incentive": 0.000183,
+     "emission": 0.031458,
+     "consensus": 0.000183,
+     "last_update": 9556229,
+     "block_at_registration": 9556229,
+     "pruning_score": null
+    },
+    {
+     "uid": 13,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9564500,
+     "block_at_registration": 9564500,
+     "pruning_score": null
+    },
+    {
+     "uid": 14,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9569897,
+     "block_at_registration": 9569897,
+     "pruning_score": null
+    },
+    {
+     "uid": 15,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9570652,
+     "block_at_registration": 9570652,
+     "pruning_score": null
+    },
+    {
+     "uid": 16,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 4033681,
+     "block_at_registration": 7688927,
+     "pruning_score": null
+    },
+    {
+     "uid": 17,
+     "incentive": 0.000198,
+     "emission": 0.033555,
+     "consensus": 0.000198,
+     "last_update": 9597955,
+     "block_at_registration": 9597955,
+     "pruning_score": null
+    },
+    {
+     "uid": 18,
+     "incentive": 0.00029,
+     "emission": 0.049255,
+     "consensus": 0.000305,
+     "last_update": 8045344,
+     "block_at_registration": 8045344,
+     "pruning_score": null
+    },
+    {
+     "uid": 19,
+     "incentive": 0.001694,
+     "emission": 0.278898,
+     "consensus": 0.00174,
+     "last_update": 9638415,
+     "block_at_registration": 9638415,
+     "pruning_score": null
+    },
+    {
+     "uid": 20,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9682705,
+     "block_at_registration": 9682705,
+     "pruning_score": null
+    },
+    {
+     "uid": 21,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8062868,
+     "block_at_registration": 8062868,
+     "pruning_score": null
+    },
+    {
+     "uid": 22,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9726139,
+     "block_at_registration": 9726139,
+     "pruning_score": null
+    },
+    {
+     "uid": 23,
+     "incentive": 6.1e-05,
+     "emission": 0.010484,
+     "consensus": 6.1e-05,
+     "last_update": 8068724,
+     "block_at_registration": 8068724,
+     "pruning_score": null
+    },
+    {
+     "uid": 24,
+     "incentive": 0.001297,
+     "emission": 0.214899,
+     "consensus": 0.001312,
+     "last_update": 9732073,
+     "block_at_registration": 9732073,
+     "pruning_score": null
+    },
+    {
+     "uid": 25,
+     "incentive": 0.000702,
+     "emission": 0.11674,
+     "consensus": 0.000702,
+     "last_update": 9758735,
+     "block_at_registration": 9758735,
+     "pruning_score": null
+    },
+    {
+     "uid": 26,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8075935,
+     "block_at_registration": 8075935,
+     "pruning_score": null
+    },
+    {
+     "uid": 27,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8081260,
+     "block_at_registration": 8081260,
+     "pruning_score": null
+    },
+    {
+     "uid": 28,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8082285,
+     "block_at_registration": 8082285,
+     "pruning_score": null
+    },
+    {
+     "uid": 29,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8097583,
+     "block_at_registration": 8097583,
+     "pruning_score": null
+    },
+    {
+     "uid": 30,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8108929,
+     "block_at_registration": 8108929,
+     "pruning_score": null
+    },
+    {
+     "uid": 31,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8097923,
+     "block_at_registration": 8097923,
+     "pruning_score": null
+    },
+    {
+     "uid": 32,
+     "incentive": 1.5e-05,
+     "emission": 0.004066,
+     "consensus": 1.5e-05,
+     "last_update": 8098276,
+     "block_at_registration": 8098276,
+     "pruning_score": null
+    },
+    {
+     "uid": 33,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8101637,
+     "block_at_registration": 8101637,
+     "pruning_score": null
+    },
+    {
+     "uid": 34,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8103312,
+     "block_at_registration": 8103312,
+     "pruning_score": null
+    },
+    {
+     "uid": 35,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8153548,
+     "block_at_registration": 8153548,
+     "pruning_score": null
+    },
+    {
+     "uid": 36,
+     "incentive": 1.5e-05,
+     "emission": 0.004193,
+     "consensus": 1.5e-05,
+     "last_update": 8109595,
+     "block_at_registration": 8109595,
+     "pruning_score": null
+    },
+    {
+     "uid": 37,
+     "incentive": 9.2e-05,
+     "emission": 0.016774,
+     "consensus": 9.2e-05,
+     "last_update": 8110668,
+     "block_at_registration": 8110668,
+     "pruning_score": null
+    },
+    {
+     "uid": 38,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8116560,
+     "block_at_registration": 8116560,
+     "pruning_score": null
+    },
+    {
+     "uid": 39,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8128933,
+     "block_at_registration": 8128933,
+     "pruning_score": null
+    },
+    {
+     "uid": 40,
+     "incentive": 0.000122,
+     "emission": 0.02084,
+     "consensus": 0.000122,
+     "last_update": 8262496,
+     "block_at_registration": 8262496,
+     "pruning_score": null
+    },
+    {
+     "uid": 42,
+     "incentive": 0.000412,
+     "emission": 0.068781,
+     "consensus": 0.000412,
+     "last_update": 8980730,
+     "block_at_registration": 8980730,
+     "pruning_score": null
+    },
+    {
+     "uid": 43,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8133289,
+     "block_at_registration": 8133289,
+     "pruning_score": null
+    },
+    {
+     "uid": 44,
+     "incentive": 4.6e-05,
+     "emission": 0.009974,
+     "consensus": 6.1e-05,
+     "last_update": 8133711,
+     "block_at_registration": 8133711,
+     "pruning_score": null
+    },
+    {
+     "uid": 45,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8142422,
+     "block_at_registration": 8142422,
+     "pruning_score": null
+    },
+    {
+     "uid": 46,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8168693,
+     "block_at_registration": 8168693,
+     "pruning_score": null
+    },
+    {
+     "uid": 48,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8175071,
+     "block_at_registration": 8175071,
+     "pruning_score": null
+    },
+    {
+     "uid": 49,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8358200,
+     "block_at_registration": 8358200,
+     "pruning_score": null
+    },
+    {
+     "uid": 50,
+     "incentive": 0.00621,
+     "emission": 1.018318,
+     "consensus": 0.006378,
+     "last_update": 8569580,
+     "block_at_registration": 8569580,
+     "pruning_score": null
+    },
+    {
+     "uid": 51,
+     "incentive": 7.6e-05,
+     "emission": 0.01258,
+     "consensus": 7.6e-05,
+     "last_update": 8204771,
+     "block_at_registration": 8204771,
+     "pruning_score": null
+    },
+    {
+     "uid": 52,
+     "incentive": 0.001404,
+     "emission": 0.230415,
+     "consensus": 0.001404,
+     "last_update": 8210737,
+     "block_at_registration": 8210737,
+     "pruning_score": null
+    },
+    {
+     "uid": 53,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8297841,
+     "block_at_registration": 8297841,
+     "pruning_score": null
+    },
+    {
+     "uid": 54,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8312197,
+     "block_at_registration": 8312197,
+     "pruning_score": null
+    },
+    {
+     "uid": 55,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8546943,
+     "block_at_registration": 8546943,
+     "pruning_score": null
+    },
+    {
+     "uid": 56,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8318150,
+     "block_at_registration": 8318150,
+     "pruning_score": null
+    },
+    {
+     "uid": 57,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8318680,
+     "block_at_registration": 8318680,
+     "pruning_score": null
+    },
+    {
+     "uid": 58,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8326177,
+     "block_at_registration": 8326177,
+     "pruning_score": null
+    },
+    {
+     "uid": 59,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8361152,
+     "block_at_registration": 8361152,
+     "pruning_score": null
+    },
+    {
+     "uid": 60,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8387699,
+     "block_at_registration": 8387699,
+     "pruning_score": null
+    },
+    {
+     "uid": 61,
+     "incentive": 0.003525,
+     "emission": 0.57902,
+     "consensus": 0.003677,
+     "last_update": 8362190,
+     "block_at_registration": 8362190,
+     "pruning_score": null
+    },
+    {
+     "uid": 62,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8662374,
+     "block_at_registration": 8662374,
+     "pruning_score": null
+    },
+    {
+     "uid": 63,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8364585,
+     "block_at_registration": 8364585,
+     "pruning_score": null
+    },
+    {
+     "uid": 64,
+     "incentive": 0.000473,
+     "emission": 0.077597,
+     "consensus": 0.000458,
+     "last_update": 8374869,
+     "block_at_registration": 8374869,
+     "pruning_score": null
+    },
+    {
+     "uid": 65,
+     "incentive": 0.006683,
+     "emission": 1.094816,
+     "consensus": 0.007004,
+     "last_update": 8384985,
+     "block_at_registration": 8384985,
+     "pruning_score": null
+    },
+    {
+     "uid": 66,
+     "incentive": 0.003677,
+     "emission": 0.602581,
+     "consensus": 0.003723,
+     "last_update": 9469769,
+     "block_at_registration": 9469769,
+     "pruning_score": null
+    },
+    {
+     "uid": 67,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8408339,
+     "block_at_registration": 8408339,
+     "pruning_score": null
+    },
+    {
+     "uid": 68,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8413339,
+     "block_at_registration": 8413339,
+     "pruning_score": null
+    },
+    {
+     "uid": 69,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8425527,
+     "block_at_registration": 8425527,
+     "pruning_score": null
+    },
+    {
+     "uid": 70,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8451920,
+     "block_at_registration": 8451920,
+     "pruning_score": null
+    },
+    {
+     "uid": 71,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8454869,
+     "block_at_registration": 8454869,
+     "pruning_score": null
+    },
+    {
+     "uid": 73,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8471113,
+     "block_at_registration": 8471113,
+     "pruning_score": null
+    },
+    {
+     "uid": 74,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8473672,
+     "block_at_registration": 8473672,
+     "pruning_score": null
+    },
+    {
+     "uid": 75,
+     "incentive": 0.000137,
+     "emission": 0.022922,
+     "consensus": 0.000137,
+     "last_update": 8201465,
+     "block_at_registration": 8201465,
+     "pruning_score": null
+    },
+    {
+     "uid": 76,
+     "incentive": 0.005356,
+     "emission": 0.878413,
+     "consensus": 0.005371,
+     "last_update": 9245138,
+     "block_at_registration": 9245138,
+     "pruning_score": null
+    },
+    {
+     "uid": 77,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8803017,
+     "block_at_registration": 8803017,
+     "pruning_score": null
+    },
+    {
+     "uid": 78,
+     "incentive": 3.1e-05,
+     "emission": 0.00629,
+     "consensus": 3.1e-05,
+     "last_update": 8483027,
+     "block_at_registration": 8483027,
+     "pruning_score": null
+    },
+    {
+     "uid": 79,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8491162,
+     "block_at_registration": 8491162,
+     "pruning_score": null
+    },
+    {
+     "uid": 80,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8496755,
+     "block_at_registration": 8496755,
+     "pruning_score": null
+    },
+    {
+     "uid": 81,
+     "incentive": 0.00209,
+     "emission": 0.342846,
+     "consensus": 0.00209,
+     "last_update": 8528101,
+     "block_at_registration": 8528101,
+     "pruning_score": null
+    },
+    {
+     "uid": 82,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8528260,
+     "block_at_registration": 8528260,
+     "pruning_score": null
+    },
+    {
+     "uid": 83,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8576595,
+     "block_at_registration": 8576595,
+     "pruning_score": null
+    },
+    {
+     "uid": 85,
+     "incentive": 0.000885,
+     "emission": 0.146118,
+     "consensus": 0.000885,
+     "last_update": 8768647,
+     "block_at_registration": 8768647,
+     "pruning_score": null
+    },
+    {
+     "uid": 86,
+     "incentive": 0.000427,
+     "emission": 0.070907,
+     "consensus": 0.000427,
+     "last_update": 8657718,
+     "block_at_registration": 8657718,
+     "pruning_score": null
+    },
+    {
+     "uid": 87,
+     "incentive": 0.00032,
+     "emission": 0.054515,
+     "consensus": 0.00032,
+     "last_update": 4235798,
+     "block_at_registration": 7592077,
+     "pruning_score": null
+    },
+    {
+     "uid": 88,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8669544,
+     "block_at_registration": 8669544,
+     "pruning_score": null
+    },
+    {
+     "uid": 89,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8683473,
+     "block_at_registration": 8683473,
+     "pruning_score": null
+    },
+    {
+     "uid": 90,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8673488,
+     "block_at_registration": 8673488,
+     "pruning_score": null
+    },
+    {
+     "uid": 92,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8684935,
+     "block_at_registration": 8684935,
+     "pruning_score": null
+    },
+    {
+     "uid": 93,
+     "incentive": 0.000641,
+     "emission": 0.106121,
+     "consensus": 0.000641,
+     "last_update": 8692239,
+     "block_at_registration": 8692239,
+     "pruning_score": null
+    },
+    {
+     "uid": 94,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8717573,
+     "block_at_registration": 8717573,
+     "pruning_score": null
+    },
+    {
+     "uid": 95,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9730157,
+     "block_at_registration": 9730157,
+     "pruning_score": null
+    },
+    {
+     "uid": 96,
+     "incentive": 0.000153,
+     "emission": 0.026806,
+     "consensus": 0.000153,
+     "last_update": 8729891,
+     "block_at_registration": 8729891,
+     "pruning_score": null
+    },
+    {
+     "uid": 97,
+     "incentive": 0.002014,
+     "emission": 0.329936,
+     "consensus": 0.002045,
+     "last_update": 8731231,
+     "block_at_registration": 8731231,
+     "pruning_score": null
+    },
+    {
+     "uid": 98,
+     "incentive": 0.00174,
+     "emission": 0.286524,
+     "consensus": 0.001831,
+     "last_update": 8733063,
+     "block_at_registration": 8733063,
+     "pruning_score": null
+    },
+    {
+     "uid": 99,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9088274,
+     "block_at_registration": 9088274,
+     "pruning_score": null
+    },
+    {
+     "uid": 100,
+     "incentive": 0.007782,
+     "emission": 1.277206,
+     "consensus": 0.007767,
+     "last_update": 8743717,
+     "block_at_registration": 8743717,
+     "pruning_score": null
+    },
+    {
+     "uid": 101,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8892343,
+     "block_at_registration": 8892343,
+     "pruning_score": null
+    },
+    {
+     "uid": 102,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8752495,
+     "block_at_registration": 8752495,
+     "pruning_score": null
+    },
+    {
+     "uid": 103,
+     "incentive": 0.000153,
+     "emission": 0.027264,
+     "consensus": 0.000153,
+     "last_update": 8768715,
+     "block_at_registration": 8768715,
+     "pruning_score": null
+    },
+    {
+     "uid": 105,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8773797,
+     "block_at_registration": 8773797,
+     "pruning_score": null
+    },
+    {
+     "uid": 106,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8779539,
+     "block_at_registration": 8779539,
+     "pruning_score": null
+    },
+    {
+     "uid": 107,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8787144,
+     "block_at_registration": 8787144,
+     "pruning_score": null
+    },
+    {
+     "uid": 108,
+     "incentive": 1.5e-05,
+     "emission": 0.004066,
+     "consensus": 1.5e-05,
+     "last_update": 8787365,
+     "block_at_registration": 8787365,
+     "pruning_score": null
+    },
+    {
+     "uid": 109,
+     "incentive": 0.000702,
+     "emission": 0.115347,
+     "consensus": 0.000702,
+     "last_update": 8792082,
+     "block_at_registration": 8792082,
+     "pruning_score": null
+    },
+    {
+     "uid": 110,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8795464,
+     "block_at_registration": 8795464,
+     "pruning_score": null
+    },
+    {
+     "uid": 111,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8795512,
+     "block_at_registration": 8795512,
+     "pruning_score": null
+    },
+    {
+     "uid": 112,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8804555,
+     "block_at_registration": 8804555,
+     "pruning_score": null
+    },
+    {
+     "uid": 113,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8806983,
+     "block_at_registration": 8806983,
+     "pruning_score": null
+    },
+    {
+     "uid": 114,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8810568,
+     "block_at_registration": 8810568,
+     "pruning_score": null
+    },
+    {
+     "uid": 115,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8811320,
+     "block_at_registration": 8811320,
+     "pruning_score": null
+    },
+    {
+     "uid": 116,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8821435,
+     "block_at_registration": 8821435,
+     "pruning_score": null
+    },
+    {
+     "uid": 117,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8829832,
+     "block_at_registration": 8829832,
+     "pruning_score": null
+    },
+    {
+     "uid": 118,
+     "incentive": 7.6e-05,
+     "emission": 0.014677,
+     "consensus": 7.6e-05,
+     "last_update": 8829872,
+     "block_at_registration": 8829872,
+     "pruning_score": null
+    },
+    {
+     "uid": 119,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8831362,
+     "block_at_registration": 8831362,
+     "pruning_score": null
+    },
+    {
+     "uid": 120,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8843139,
+     "block_at_registration": 8843139,
+     "pruning_score": null
+    },
+    {
+     "uid": 121,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8892508,
+     "block_at_registration": 8892508,
+     "pruning_score": null
+    },
+    {
+     "uid": 122,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8843221,
+     "block_at_registration": 8843221,
+     "pruning_score": null
+    },
+    {
+     "uid": 123,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8849294,
+     "block_at_registration": 8849294,
+     "pruning_score": null
+    },
+    {
+     "uid": 124,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8851182,
+     "block_at_registration": 8851182,
+     "pruning_score": null
+    },
+    {
+     "uid": 125,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8853272,
+     "block_at_registration": 8853272,
+     "pruning_score": null
+    },
+    {
+     "uid": 126,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9578872,
+     "block_at_registration": 9578872,
+     "pruning_score": null
+    },
+    {
+     "uid": 127,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8858023,
+     "block_at_registration": 8858023,
+     "pruning_score": null
+    },
+    {
+     "uid": 128,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9208211,
+     "block_at_registration": 9208211,
+     "pruning_score": null
+    },
+    {
+     "uid": 129,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8858510,
+     "block_at_registration": 8858510,
+     "pruning_score": null
+    },
+    {
+     "uid": 130,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8865980,
+     "block_at_registration": 8865980,
+     "pruning_score": null
+    },
+    {
+     "uid": 131,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8873942,
+     "block_at_registration": 8873942,
+     "pruning_score": null
+    },
+    {
+     "uid": 132,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8880212,
+     "block_at_registration": 8880212,
+     "pruning_score": null
+    },
+    {
+     "uid": 133,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8880909,
+     "block_at_registration": 8880909,
+     "pruning_score": null
+    },
+    {
+     "uid": 134,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8892980,
+     "block_at_registration": 8892980,
+     "pruning_score": null
+    },
+    {
+     "uid": 135,
+     "incentive": 0.003098,
+     "emission": 0.508293,
+     "consensus": 0.003098,
+     "last_update": 8923395,
+     "block_at_registration": 8923395,
+     "pruning_score": null
+    },
+    {
+     "uid": 136,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9114567,
+     "block_at_registration": 9114567,
+     "pruning_score": null
+    },
+    {
+     "uid": 137,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8907980,
+     "block_at_registration": 8907980,
+     "pruning_score": null
+    },
+    {
+     "uid": 138,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8909196,
+     "block_at_registration": 8909196,
+     "pruning_score": null
+    },
+    {
+     "uid": 139,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8920785,
+     "block_at_registration": 8920785,
+     "pruning_score": null
+    },
+    {
+     "uid": 140,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8941203,
+     "block_at_registration": 8941203,
+     "pruning_score": null
+    },
+    {
+     "uid": 141,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8942619,
+     "block_at_registration": 8942619,
+     "pruning_score": null
+    },
+    {
+     "uid": 142,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8943269,
+     "block_at_registration": 8943269,
+     "pruning_score": null
+    },
+    {
+     "uid": 143,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8944934,
+     "block_at_registration": 8944934,
+     "pruning_score": null
+    },
+    {
+     "uid": 144,
+     "incentive": 0.005219,
+     "emission": 0.855665,
+     "consensus": 0.005203,
+     "last_update": 8950860,
+     "block_at_registration": 8950860,
+     "pruning_score": null
+    },
+    {
+     "uid": 145,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8967981,
+     "block_at_registration": 8967981,
+     "pruning_score": null
+    },
+    {
+     "uid": 146,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8972657,
+     "block_at_registration": 8972657,
+     "pruning_score": null
+    },
+    {
+     "uid": 147,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8980144,
+     "block_at_registration": 8980144,
+     "pruning_score": null
+    },
+    {
+     "uid": 148,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8984285,
+     "block_at_registration": 8984285,
+     "pruning_score": null
+    },
+    {
+     "uid": 149,
+     "incentive": 0.00058,
+     "emission": 0.096758,
+     "consensus": 0.00061,
+     "last_update": 4699479,
+     "block_at_registration": 7538009,
+     "pruning_score": null
+    },
+    {
+     "uid": 150,
+     "incentive": 6.1e-05,
+     "emission": 0.010484,
+     "consensus": 6.1e-05,
+     "last_update": 8996698,
+     "block_at_registration": 8996698,
+     "pruning_score": null
+    },
+    {
+     "uid": 151,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9001777,
+     "block_at_registration": 9001777,
+     "pruning_score": null
+    },
+    {
+     "uid": 152,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9010303,
+     "block_at_registration": 9010303,
+     "pruning_score": null
+    },
+    {
+     "uid": 153,
+     "incentive": 0.003464,
+     "emission": 0.569125,
+     "consensus": 0.003616,
+     "last_update": 9014840,
+     "block_at_registration": 9014840,
+     "pruning_score": null
+    },
+    {
+     "uid": 154,
+     "incentive": 0.000122,
+     "emission": 0.020828,
+     "consensus": 0.000122,
+     "last_update": 9022530,
+     "block_at_registration": 9022530,
+     "pruning_score": null
+    },
+    {
+     "uid": 155,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 4745834,
+     "block_at_registration": 7590422,
+     "pruning_score": null
+    },
+    {
+     "uid": 156,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9024369,
+     "block_at_registration": 9024369,
+     "pruning_score": null
+    },
+    {
+     "uid": 157,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8778356,
+     "block_at_registration": 8778356,
+     "pruning_score": null
+    },
+    {
+     "uid": 158,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9024516,
+     "block_at_registration": 9024516,
+     "pruning_score": null
+    },
+    {
+     "uid": 159,
+     "incentive": 1.5e-05,
+     "emission": 0.004037,
+     "consensus": 1.5e-05,
+     "last_update": 4762393,
+     "block_at_registration": 7593577,
+     "pruning_score": null
+    },
+    {
+     "uid": 160,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9038774,
+     "block_at_registration": 9038774,
+     "pruning_score": null
+    },
+    {
+     "uid": 161,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9052439,
+     "block_at_registration": 9052439,
+     "pruning_score": null
+    },
+    {
+     "uid": 162,
+     "incentive": 0.001511,
+     "emission": 0.249569,
+     "consensus": 0.001511,
+     "last_update": 9052739,
+     "block_at_registration": 9052739,
+     "pruning_score": null
+    },
+    {
+     "uid": 163,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9059196,
+     "block_at_registration": 9059196,
+     "pruning_score": null
+    },
+    {
+     "uid": 164,
+     "incentive": 0.010773,
+     "emission": 1.76622,
+     "consensus": 0.010849,
+     "last_update": 9067928,
+     "block_at_registration": 9067928,
+     "pruning_score": null
+    },
+    {
+     "uid": 165,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9069967,
+     "block_at_registration": 9069967,
+     "pruning_score": null
+    },
+    {
+     "uid": 166,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9080180,
+     "block_at_registration": 9080180,
+     "pruning_score": null
+    },
+    {
+     "uid": 167,
+     "incentive": 0.000137,
+     "emission": 0.022768,
+     "consensus": 0.000137,
+     "last_update": 9346804,
+     "block_at_registration": 9346804,
+     "pruning_score": null
+    },
+    {
+     "uid": 168,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9082037,
+     "block_at_registration": 9082037,
+     "pruning_score": null
+    },
+    {
+     "uid": 169,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9361740,
+     "block_at_registration": 9361740,
+     "pruning_score": null
+    },
+    {
+     "uid": 170,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9084382,
+     "block_at_registration": 9084382,
+     "pruning_score": null
+    },
+    {
+     "uid": 171,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 4806812,
+     "block_at_registration": 7707365,
+     "pruning_score": null
+    },
+    {
+     "uid": 172,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9085711,
+     "block_at_registration": 9085711,
+     "pruning_score": null
+    },
+    {
+     "uid": 173,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 9089371,
+     "block_at_registration": 9089371,
+     "pruning_score": null
+    },
+    {
+     "uid": 174,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9157423,
+     "block_at_registration": 9157423,
+     "pruning_score": null
+    },
+    {
+     "uid": 175,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9107977,
+     "block_at_registration": 9107977,
+     "pruning_score": null
+    },
+    {
+     "uid": 176,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9186519,
+     "block_at_registration": 9186519,
+     "pruning_score": null
+    },
+    {
+     "uid": 177,
+     "incentive": 1.5e-05,
+     "emission": 0.004194,
+     "consensus": 1.5e-05,
+     "last_update": 9119284,
+     "block_at_registration": 9119284,
+     "pruning_score": null
+    },
+    {
+     "uid": 178,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9123727,
+     "block_at_registration": 9123727,
+     "pruning_score": null
+    },
+    {
+     "uid": 179,
+     "incentive": 6.1e-05,
+     "emission": 0.012433,
+     "consensus": 7.6e-05,
+     "last_update": 9125385,
+     "block_at_registration": 9125385,
+     "pruning_score": null
+    },
+    {
+     "uid": 180,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9129318,
+     "block_at_registration": 9129318,
+     "pruning_score": null
+    },
+    {
+     "uid": 181,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9672095,
+     "block_at_registration": 9672095,
+     "pruning_score": null
+    },
+    {
+     "uid": 182,
+     "incentive": 6.1e-05,
+     "emission": 0.010484,
+     "consensus": 6.1e-05,
+     "last_update": 4901308,
+     "block_at_registration": 7771796,
+     "pruning_score": null
+    },
+    {
+     "uid": 183,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9295511,
+     "block_at_registration": 9295511,
+     "pruning_score": null
+    },
+    {
+     "uid": 184,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9138178,
+     "block_at_registration": 9138178,
+     "pruning_score": null
+    },
+    {
+     "uid": 185,
+     "incentive": 6.1e-05,
+     "emission": 0.010484,
+     "consensus": 6.1e-05,
+     "last_update": 9165475,
+     "block_at_registration": 9165475,
+     "pruning_score": null
+    },
+    {
+     "uid": 186,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9171736,
+     "block_at_registration": 9171736,
+     "pruning_score": null
+    },
+    {
+     "uid": 188,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8492269,
+     "block_at_registration": 8492269,
+     "pruning_score": null
+    },
+    {
+     "uid": 190,
+     "incentive": 0.000702,
+     "emission": 0.116612,
+     "consensus": 0.000702,
+     "last_update": 8591646,
+     "block_at_registration": 8591646,
+     "pruning_score": null
+    },
+    {
+     "uid": 191,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8626726,
+     "block_at_registration": 8626726,
+     "pruning_score": null
+    },
+    {
+     "uid": 192,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8230635,
+     "block_at_registration": 8230635,
+     "pruning_score": null
+    },
+    {
+     "uid": 193,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 8241219,
+     "block_at_registration": 8241219,
+     "pruning_score": null
+    },
+    {
+     "uid": 194,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8188975,
+     "block_at_registration": 8188975,
+     "pruning_score": null
+    },
+    {
+     "uid": 195,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8193531,
+     "block_at_registration": 8193531,
+     "pruning_score": null
+    },
+    {
+     "uid": 196,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8199740,
+     "block_at_registration": 8199740,
+     "pruning_score": null
+    },
+    {
+     "uid": 197,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 9175548,
+     "block_at_registration": 9175548,
+     "pruning_score": null
+    },
+    {
+     "uid": 198,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9189158,
+     "block_at_registration": 9189158,
+     "pruning_score": null
+    },
+    {
+     "uid": 199,
+     "incentive": 0.002426,
+     "emission": 0.398471,
+     "consensus": 0.002426,
+     "last_update": 9202599,
+     "block_at_registration": 9202599,
+     "pruning_score": null
+    },
+    {
+     "uid": 200,
+     "incentive": 1.5e-05,
+     "emission": 0.004193,
+     "consensus": 1.5e-05,
+     "last_update": 9282657,
+     "block_at_registration": 9282657,
+     "pruning_score": null
+    },
+    {
+     "uid": 201,
+     "incentive": 0.018891,
+     "emission": 3.094471,
+     "consensus": 0.01944,
+     "last_update": 5105649,
+     "block_at_registration": 7838678,
+     "pruning_score": null
+    },
+    {
+     "uid": 202,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9210676,
+     "block_at_registration": 9210676,
+     "pruning_score": null
+    },
+    {
+     "uid": 203,
+     "incentive": 0.002106,
+     "emission": 0.346453,
+     "consensus": 0.002167,
+     "last_update": 9510790,
+     "block_at_registration": 9510790,
+     "pruning_score": null
+    },
+    {
+     "uid": 204,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9215815,
+     "block_at_registration": 9215815,
+     "pruning_score": null
+    },
+    {
+     "uid": 205,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9217049,
+     "block_at_registration": 9217049,
+     "pruning_score": null
+    },
+    {
+     "uid": 206,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9245417,
+     "block_at_registration": 9245417,
+     "pruning_score": null
+    },
+    {
+     "uid": 207,
+     "incentive": 0.000107,
+     "emission": 0.018598,
+     "consensus": 0.000107,
+     "last_update": 9246799,
+     "block_at_registration": 9246799,
+     "pruning_score": null
+    },
+    {
+     "uid": 208,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9250020,
+     "block_at_registration": 9250020,
+     "pruning_score": null
+    },
+    {
+     "uid": 209,
+     "incentive": 1.5e-05,
+     "emission": 0.00391,
+     "consensus": 1.5e-05,
+     "last_update": 9224920,
+     "block_at_registration": 9224920,
+     "pruning_score": null
+    },
+    {
+     "uid": 210,
+     "incentive": 0.034257,
+     "emission": 5.613028,
+     "consensus": 0.034195,
+     "last_update": 9230475,
+     "block_at_registration": 9230475,
+     "pruning_score": null
+    },
+    {
+     "uid": 212,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9231443,
+     "block_at_registration": 9231443,
+     "pruning_score": null
+    },
+    {
+     "uid": 213,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9258799,
+     "block_at_registration": 9258799,
+     "pruning_score": null
+    },
+    {
+     "uid": 214,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9258956,
+     "block_at_registration": 9258956,
+     "pruning_score": null
+    },
+    {
+     "uid": 215,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9261685,
+     "block_at_registration": 9261685,
+     "pruning_score": null
+    },
+    {
+     "uid": 216,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9272829,
+     "block_at_registration": 9272829,
+     "pruning_score": null
+    },
+    {
+     "uid": 217,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9274122,
+     "block_at_registration": 9274122,
+     "pruning_score": null
+    },
+    {
+     "uid": 218,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9277387,
+     "block_at_registration": 9277387,
+     "pruning_score": null
+    },
+    {
+     "uid": 219,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9283759,
+     "block_at_registration": 9283759,
+     "pruning_score": null
+    },
+    {
+     "uid": 220,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9291556,
+     "block_at_registration": 9291556,
+     "pruning_score": null
+    },
+    {
+     "uid": 221,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9293922,
+     "block_at_registration": 9293922,
+     "pruning_score": null
+    },
+    {
+     "uid": 222,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9301434,
+     "block_at_registration": 9301434,
+     "pruning_score": null
+    },
+    {
+     "uid": 223,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9314677,
+     "block_at_registration": 9314677,
+     "pruning_score": null
+    },
+    {
+     "uid": 224,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9319974,
+     "block_at_registration": 9319974,
+     "pruning_score": null
+    },
+    {
+     "uid": 225,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 9322138,
+     "block_at_registration": 9322138,
+     "pruning_score": null
+    },
+    {
+     "uid": 226,
+     "incentive": 3.1e-05,
+     "emission": 0.00629,
+     "consensus": 3.1e-05,
+     "last_update": 9331763,
+     "block_at_registration": 9331763,
+     "pruning_score": null
+    },
+    {
+     "uid": 227,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9362802,
+     "block_at_registration": 9362802,
+     "pruning_score": null
+    },
+    {
+     "uid": 228,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9365244,
+     "block_at_registration": 9365244,
+     "pruning_score": null
+    },
+    {
+     "uid": 229,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9367982,
+     "block_at_registration": 9367982,
+     "pruning_score": null
+    },
+    {
+     "uid": 230,
+     "incentive": 0.002777,
+     "emission": 0.455096,
+     "consensus": 0.002762,
+     "last_update": 8889649,
+     "block_at_registration": 8889649,
+     "pruning_score": null
+    },
+    {
+     "uid": 231,
+     "incentive": 0.000137,
+     "emission": 0.023069,
+     "consensus": 0.000137,
+     "last_update": 9369344,
+     "block_at_registration": 9369344,
+     "pruning_score": null
+    },
+    {
+     "uid": 232,
+     "incentive": 0.01149,
+     "emission": 1.883377,
+     "consensus": 0.011521,
+     "last_update": 9370811,
+     "block_at_registration": 9370811,
+     "pruning_score": null
+    },
+    {
+     "uid": 233,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9372739,
+     "block_at_registration": 9372739,
+     "pruning_score": null
+    },
+    {
+     "uid": 234,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 9730932,
+     "block_at_registration": 9730932,
+     "pruning_score": null
+    },
+    {
+     "uid": 235,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9385660,
+     "block_at_registration": 9385660,
+     "pruning_score": null
+    },
+    {
+     "uid": 236,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9395679,
+     "block_at_registration": 9395679,
+     "pruning_score": null
+    },
+    {
+     "uid": 237,
+     "incentive": 1.5e-05,
+     "emission": 0.004193,
+     "consensus": 1.5e-05,
+     "last_update": 5414038,
+     "block_at_registration": 7911915,
+     "pruning_score": null
+    },
+    {
+     "uid": 238,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9396631,
+     "block_at_registration": 9396631,
+     "pruning_score": null
+    },
+    {
+     "uid": 239,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9403434,
+     "block_at_registration": 9403434,
+     "pruning_score": null
+    },
+    {
+     "uid": 240,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9407020,
+     "block_at_registration": 9407020,
+     "pruning_score": null
+    },
+    {
+     "uid": 241,
+     "incentive": 0.002594,
+     "emission": 0.427194,
+     "consensus": 0.002594,
+     "last_update": 9648529,
+     "block_at_registration": 9648529,
+     "pruning_score": null
+    },
+    {
+     "uid": 242,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9408484,
+     "block_at_registration": 9408484,
+     "pruning_score": null
+    },
+    {
+     "uid": 243,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9418772,
+     "block_at_registration": 9418772,
+     "pruning_score": null
+    },
+    {
+     "uid": 244,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9424380,
+     "block_at_registration": 9424380,
+     "pruning_score": null
+    },
+    {
+     "uid": 245,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9424393,
+     "block_at_registration": 9424393,
+     "pruning_score": null
+    },
+    {
+     "uid": 246,
+     "incentive": 0.002609,
+     "emission": 0.427859,
+     "consensus": 0.002609,
+     "last_update": 5477303,
+     "block_at_registration": 7925701,
+     "pruning_score": null
+    },
+    {
+     "uid": 247,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9470893,
+     "block_at_registration": 9470893,
+     "pruning_score": null
+    },
+    {
+     "uid": 248,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9479074,
+     "block_at_registration": 9479074,
+     "pruning_score": null
+    },
+    {
+     "uid": 249,
+     "incentive": 6.1e-05,
+     "emission": 0.010484,
+     "consensus": 6.1e-05,
+     "last_update": 9480542,
+     "block_at_registration": 9480542,
+     "pruning_score": null
+    },
+    {
+     "uid": 251,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9498992,
+     "block_at_registration": 9498992,
+     "pruning_score": null
+    },
+    {
+     "uid": 252,
+     "incentive": 0,
+     "emission": 0.002097,
+     "consensus": 0,
+     "last_update": 9501368,
+     "block_at_registration": 9501368,
+     "pruning_score": null
+    },
+    {
+     "uid": 253,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9510547,
+     "block_at_registration": 9510547,
+     "pruning_score": null
+    },
+    {
+     "uid": 254,
+     "incentive": 0.000992,
+     "emission": 0.164847,
+     "consensus": 0.001007,
+     "last_update": 9511322,
+     "block_at_registration": 9511322,
+     "pruning_score": null
+    },
+    {
+     "uid": 255,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9526819,
+     "block_at_registration": 9526819,
+     "pruning_score": null
+    }
+   ]
+  },
+  "64": {
+   "name": "Chutes",
+   "block": 9774414,
+   "uids_total": 256,
+   "validators": 21,
+   "miners": [
+    {
+     "uid": 0,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491635,
+     "block_at_registration": 9491635,
+     "pruning_score": null
+    },
+    {
+     "uid": 2,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4540477,
+     "block_at_registration": 8010697,
+     "pruning_score": null
+    },
+    {
+     "uid": 3,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8364752,
+     "block_at_registration": 8364752,
+     "pruning_score": null
+    },
+    {
+     "uid": 4,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8659837,
+     "block_at_registration": 8659837,
+     "pruning_score": null
+    },
+    {
+     "uid": 5,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4582512,
+     "block_at_registration": 8010698,
+     "pruning_score": null
+    },
+    {
+     "uid": 7,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8076380,
+     "block_at_registration": 8076380,
+     "pruning_score": null
+    },
+    {
+     "uid": 8,
+     "incentive": 0.04094,
+     "emission": 6.043391,
+     "consensus": 0.04094,
+     "last_update": 8340650,
+     "block_at_registration": 8340650,
+     "pruning_score": null
+    },
+    {
+     "uid": 9,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8123330,
+     "block_at_registration": 8123330,
+     "pruning_score": null
+    },
+    {
+     "uid": 10,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9265874,
+     "block_at_registration": 9265874,
+     "pruning_score": null
+    },
+    {
+     "uid": 11,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8890259,
+     "block_at_registration": 8890259,
+     "pruning_score": null
+    },
+    {
+     "uid": 12,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4598134,
+     "block_at_registration": 8031761,
+     "pruning_score": null
+    },
+    {
+     "uid": 13,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8718598,
+     "block_at_registration": 8718598,
+     "pruning_score": null
+    },
+    {
+     "uid": 14,
+     "incentive": 0.099275,
+     "emission": 14.654593,
+     "consensus": 0.099275,
+     "last_update": 4598141,
+     "block_at_registration": 7336294,
+     "pruning_score": null
+    },
+    {
+     "uid": 15,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8300681,
+     "block_at_registration": 8300681,
+     "pruning_score": null
+    },
+    {
+     "uid": 16,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8477586,
+     "block_at_registration": 8477586,
+     "pruning_score": null
+    },
+    {
+     "uid": 17,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8456326,
+     "block_at_registration": 8456326,
+     "pruning_score": null
+    },
+    {
+     "uid": 18,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8228603,
+     "block_at_registration": 8228603,
+     "pruning_score": null
+    },
+    {
+     "uid": 19,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 5583029,
+     "block_at_registration": 7957453,
+     "pruning_score": null
+    },
+    {
+     "uid": 20,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9646663,
+     "block_at_registration": 9646663,
+     "pruning_score": null
+    },
+    {
+     "uid": 21,
+     "incentive": 0.074022,
+     "emission": 10.926982,
+     "consensus": 0.074022,
+     "last_update": 8085461,
+     "block_at_registration": 8085461,
+     "pruning_score": null
+    },
+    {
+     "uid": 22,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4598982,
+     "block_at_registration": 8013507,
+     "pruning_score": null
+    },
+    {
+     "uid": 23,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8358039,
+     "block_at_registration": 8358039,
+     "pruning_score": null
+    },
+    {
+     "uid": 24,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8473703,
+     "block_at_registration": 8473703,
+     "pruning_score": null
+    },
+    {
+     "uid": 25,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8423625,
+     "block_at_registration": 8423625,
+     "pruning_score": null
+    },
+    {
+     "uid": 26,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4607879,
+     "block_at_registration": 7937137,
+     "pruning_score": null
+    },
+    {
+     "uid": 27,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9196818,
+     "block_at_registration": 9196818,
+     "pruning_score": null
+    },
+    {
+     "uid": 28,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8212166,
+     "block_at_registration": 8212166,
+     "pruning_score": null
+    },
+    {
+     "uid": 30,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8169837,
+     "block_at_registration": 8169837,
+     "pruning_score": null
+    },
+    {
+     "uid": 31,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8479744,
+     "block_at_registration": 8479744,
+     "pruning_score": null
+    },
+    {
+     "uid": 32,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8477645,
+     "block_at_registration": 8477645,
+     "pruning_score": null
+    },
+    {
+     "uid": 33,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8372282,
+     "block_at_registration": 8372282,
+     "pruning_score": null
+    },
+    {
+     "uid": 34,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8128156,
+     "block_at_registration": 8128156,
+     "pruning_score": null
+    },
+    {
+     "uid": 35,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4631380,
+     "block_at_registration": 7971278,
+     "pruning_score": null
+    },
+    {
+     "uid": 36,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8479817,
+     "block_at_registration": 8479817,
+     "pruning_score": null
+    },
+    {
+     "uid": 37,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8480012,
+     "block_at_registration": 8480012,
+     "pruning_score": null
+    },
+    {
+     "uid": 38,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8114090,
+     "block_at_registration": 8114090,
+     "pruning_score": null
+    },
+    {
+     "uid": 39,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9597466,
+     "block_at_registration": 9597466,
+     "pruning_score": null
+    },
+    {
+     "uid": 40,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8480015,
+     "block_at_registration": 8480015,
+     "pruning_score": null
+    },
+    {
+     "uid": 41,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8106595,
+     "block_at_registration": 8106595,
+     "pruning_score": null
+    },
+    {
+     "uid": 42,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8100573,
+     "block_at_registration": 8100573,
+     "pruning_score": null
+    },
+    {
+     "uid": 43,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9523454,
+     "block_at_registration": 9523454,
+     "pruning_score": null
+    },
+    {
+     "uid": 44,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8551099,
+     "block_at_registration": 8551099,
+     "pruning_score": null
+    },
+    {
+     "uid": 45,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4651940,
+     "block_at_registration": 7989097,
+     "pruning_score": null
+    },
+    {
+     "uid": 47,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8103975,
+     "block_at_registration": 8103975,
+     "pruning_score": null
+    },
+    {
+     "uid": 48,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8422356,
+     "block_at_registration": 8422356,
+     "pruning_score": null
+    },
+    {
+     "uid": 49,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8502370,
+     "block_at_registration": 8502370,
+     "pruning_score": null
+    },
+    {
+     "uid": 50,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491703,
+     "block_at_registration": 9491703,
+     "pruning_score": null
+    },
+    {
+     "uid": 51,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8641479,
+     "block_at_registration": 8641479,
+     "pruning_score": null
+    },
+    {
+     "uid": 52,
+     "incentive": 0.103578,
+     "emission": 15.290276,
+     "consensus": 0.103578,
+     "last_update": 8108821,
+     "block_at_registration": 8108821,
+     "pruning_score": null
+    },
+    {
+     "uid": 53,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8409384,
+     "block_at_registration": 8409384,
+     "pruning_score": null
+    },
+    {
+     "uid": 54,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8304895,
+     "block_at_registration": 8304895,
+     "pruning_score": null
+    },
+    {
+     "uid": 55,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8499751,
+     "block_at_registration": 8499751,
+     "pruning_score": null
+    },
+    {
+     "uid": 56,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491643,
+     "block_at_registration": 9491643,
+     "pruning_score": null
+    },
+    {
+     "uid": 57,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9434513,
+     "block_at_registration": 9434513,
+     "pruning_score": null
+    },
+    {
+     "uid": 58,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8039712,
+     "block_at_registration": 8039712,
+     "pruning_score": null
+    },
+    {
+     "uid": 60,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8184637,
+     "block_at_registration": 8184637,
+     "pruning_score": null
+    },
+    {
+     "uid": 62,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4692301,
+     "block_at_registration": 8030387,
+     "pruning_score": null
+    },
+    {
+     "uid": 63,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8440872,
+     "block_at_registration": 8440872,
+     "pruning_score": null
+    },
+    {
+     "uid": 64,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8275215,
+     "block_at_registration": 8275215,
+     "pruning_score": null
+    },
+    {
+     "uid": 65,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9476140,
+     "block_at_registration": 9476140,
+     "pruning_score": null
+    },
+    {
+     "uid": 66,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4700435,
+     "block_at_registration": 7911443,
+     "pruning_score": null
+    },
+    {
+     "uid": 67,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8499754,
+     "block_at_registration": 8499754,
+     "pruning_score": null
+    },
+    {
+     "uid": 68,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4715875,
+     "block_at_registration": 8006772,
+     "pruning_score": null
+    },
+    {
+     "uid": 69,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8659833,
+     "block_at_registration": 8659833,
+     "pruning_score": null
+    },
+    {
+     "uid": 70,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8892132,
+     "block_at_registration": 8892132,
+     "pruning_score": null
+    },
+    {
+     "uid": 72,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8210406,
+     "block_at_registration": 8210406,
+     "pruning_score": null
+    },
+    {
+     "uid": 74,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8253556,
+     "block_at_registration": 8253556,
+     "pruning_score": null
+    },
+    {
+     "uid": 75,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8849124,
+     "block_at_registration": 8849124,
+     "pruning_score": null
+    },
+    {
+     "uid": 77,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4727145,
+     "block_at_registration": 7947393,
+     "pruning_score": null
+    },
+    {
+     "uid": 78,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4727547,
+     "block_at_registration": 8010696,
+     "pruning_score": null
+    },
+    {
+     "uid": 79,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9645759,
+     "block_at_registration": 9645759,
+     "pruning_score": null
+    },
+    {
+     "uid": 80,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8400060,
+     "block_at_registration": 8400060,
+     "pruning_score": null
+    },
+    {
+     "uid": 81,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491647,
+     "block_at_registration": 9491647,
+     "pruning_score": null
+    },
+    {
+     "uid": 83,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9646846,
+     "block_at_registration": 9646846,
+     "pruning_score": null
+    },
+    {
+     "uid": 85,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4752398,
+     "block_at_registration": 7925635,
+     "pruning_score": null
+    },
+    {
+     "uid": 86,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8722475,
+     "block_at_registration": 8722475,
+     "pruning_score": null
+    },
+    {
+     "uid": 87,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8457650,
+     "block_at_registration": 8457650,
+     "pruning_score": null
+    },
+    {
+     "uid": 88,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9052942,
+     "block_at_registration": 9052942,
+     "pruning_score": null
+    },
+    {
+     "uid": 89,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9388733,
+     "block_at_registration": 9388733,
+     "pruning_score": null
+    },
+    {
+     "uid": 90,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9547454,
+     "block_at_registration": 9547454,
+     "pruning_score": null
+    },
+    {
+     "uid": 91,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8405514,
+     "block_at_registration": 8405514,
+     "pruning_score": null
+    },
+    {
+     "uid": 92,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4766374,
+     "block_at_registration": 7949434,
+     "pruning_score": null
+    },
+    {
+     "uid": 93,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8592000,
+     "block_at_registration": 8592000,
+     "pruning_score": null
+    },
+    {
+     "uid": 94,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8244313,
+     "block_at_registration": 8244313,
+     "pruning_score": null
+    },
+    {
+     "uid": 95,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8294673,
+     "block_at_registration": 8294673,
+     "pruning_score": null
+    },
+    {
+     "uid": 96,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8202188,
+     "block_at_registration": 8202188,
+     "pruning_score": null
+    },
+    {
+     "uid": 97,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8670977,
+     "block_at_registration": 8670977,
+     "pruning_score": null
+    },
+    {
+     "uid": 98,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8101765,
+     "block_at_registration": 8101765,
+     "pruning_score": null
+    },
+    {
+     "uid": 99,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8081382,
+     "block_at_registration": 8081382,
+     "pruning_score": null
+    },
+    {
+     "uid": 100,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4794317,
+     "block_at_registration": 7928254,
+     "pruning_score": null
+    },
+    {
+     "uid": 101,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8800386,
+     "block_at_registration": 8800386,
+     "pruning_score": null
+    },
+    {
+     "uid": 102,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491631,
+     "block_at_registration": 9491631,
+     "pruning_score": null
+    },
+    {
+     "uid": 103,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8300678,
+     "block_at_registration": 8300678,
+     "pruning_score": null
+    },
+    {
+     "uid": 104,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8082522,
+     "block_at_registration": 8082522,
+     "pruning_score": null
+    },
+    {
+     "uid": 105,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9649778,
+     "block_at_registration": 9649778,
+     "pruning_score": null
+    },
+    {
+     "uid": 106,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8146010,
+     "block_at_registration": 8146010,
+     "pruning_score": null
+    },
+    {
+     "uid": 107,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4801848,
+     "block_at_registration": 7983225,
+     "pruning_score": null
+    },
+    {
+     "uid": 108,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4802017,
+     "block_at_registration": 7925692,
+     "pruning_score": null
+    },
+    {
+     "uid": 109,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8351540,
+     "block_at_registration": 8351540,
+     "pruning_score": null
+    },
+    {
+     "uid": 110,
+     "incentive": 0.010681,
+     "emission": 1.57878,
+     "consensus": 0.010697,
+     "last_update": 9504019,
+     "block_at_registration": 9504019,
+     "pruning_score": null
+    },
+    {
+     "uid": 111,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491695,
+     "block_at_registration": 9491695,
+     "pruning_score": null
+    },
+    {
+     "uid": 112,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8630555,
+     "block_at_registration": 8630555,
+     "pruning_score": null
+    },
+    {
+     "uid": 113,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4802385,
+     "block_at_registration": 7951486,
+     "pruning_score": null
+    },
+    {
+     "uid": 114,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8084108,
+     "block_at_registration": 8084108,
+     "pruning_score": null
+    },
+    {
+     "uid": 115,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8412668,
+     "block_at_registration": 8412668,
+     "pruning_score": null
+    },
+    {
+     "uid": 116,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4803407,
+     "block_at_registration": 7989096,
+     "pruning_score": null
+    },
+    {
+     "uid": 117,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4803457,
+     "block_at_registration": 8023006,
+     "pruning_score": null
+    },
+    {
+     "uid": 118,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4803460,
+     "block_at_registration": 7972156,
+     "pruning_score": null
+    },
+    {
+     "uid": 119,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9479449,
+     "block_at_registration": 9479449,
+     "pruning_score": null
+    },
+    {
+     "uid": 120,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8047413,
+     "block_at_registration": 8047413,
+     "pruning_score": null
+    },
+    {
+     "uid": 121,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8044050,
+     "block_at_registration": 8044050,
+     "pruning_score": null
+    },
+    {
+     "uid": 122,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8778039,
+     "block_at_registration": 8778039,
+     "pruning_score": null
+    },
+    {
+     "uid": 123,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8050771,
+     "block_at_registration": 8050771,
+     "pruning_score": null
+    },
+    {
+     "uid": 124,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8082053,
+     "block_at_registration": 8082053,
+     "pruning_score": null
+    },
+    {
+     "uid": 125,
+     "incentive": 0.023621,
+     "emission": 3.48679,
+     "consensus": 0.023621,
+     "last_update": 4804183,
+     "block_at_registration": 7832853,
+     "pruning_score": null
+    },
+    {
+     "uid": 126,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8520702,
+     "block_at_registration": 8520702,
+     "pruning_score": null
+    },
+    {
+     "uid": 127,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8791799,
+     "block_at_registration": 8791799,
+     "pruning_score": null
+    },
+    {
+     "uid": 128,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8082157,
+     "block_at_registration": 8082157,
+     "pruning_score": null
+    },
+    {
+     "uid": 129,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4804897,
+     "block_at_registration": 7916043,
+     "pruning_score": null
+    },
+    {
+     "uid": 130,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8117680,
+     "block_at_registration": 8117680,
+     "pruning_score": null
+    },
+    {
+     "uid": 131,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8513192,
+     "block_at_registration": 8513192,
+     "pruning_score": null
+    },
+    {
+     "uid": 132,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8250477,
+     "block_at_registration": 8250477,
+     "pruning_score": null
+    },
+    {
+     "uid": 133,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8106765,
+     "block_at_registration": 8106765,
+     "pruning_score": null
+    },
+    {
+     "uid": 134,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9445950,
+     "block_at_registration": 9445950,
+     "pruning_score": null
+    },
+    {
+     "uid": 135,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4805618,
+     "block_at_registration": 7920840,
+     "pruning_score": null
+    },
+    {
+     "uid": 136,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4805619,
+     "block_at_registration": 7928247,
+     "pruning_score": null
+    },
+    {
+     "uid": 137,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8405556,
+     "block_at_registration": 8405556,
+     "pruning_score": null
+    },
+    {
+     "uid": 138,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8212161,
+     "block_at_registration": 8212161,
+     "pruning_score": null
+    },
+    {
+     "uid": 139,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8434208,
+     "block_at_registration": 8434208,
+     "pruning_score": null
+    },
+    {
+     "uid": 140,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8553932,
+     "block_at_registration": 8553932,
+     "pruning_score": null
+    },
+    {
+     "uid": 141,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8499757,
+     "block_at_registration": 8499757,
+     "pruning_score": null
+    },
+    {
+     "uid": 142,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8500180,
+     "block_at_registration": 8500180,
+     "pruning_score": null
+    },
+    {
+     "uid": 143,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4806343,
+     "block_at_registration": 8030393,
+     "pruning_score": null
+    },
+    {
+     "uid": 144,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8520512,
+     "block_at_registration": 8520512,
+     "pruning_score": null
+    },
+    {
+     "uid": 146,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8113354,
+     "block_at_registration": 8113354,
+     "pruning_score": null
+    },
+    {
+     "uid": 148,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491430,
+     "block_at_registration": 9491430,
+     "pruning_score": null
+    },
+    {
+     "uid": 149,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8077081,
+     "block_at_registration": 8077081,
+     "pruning_score": null
+    },
+    {
+     "uid": 150,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8134365,
+     "block_at_registration": 8134365,
+     "pruning_score": null
+    },
+    {
+     "uid": 151,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8101633,
+     "block_at_registration": 8101633,
+     "pruning_score": null
+    },
+    {
+     "uid": 152,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8368267,
+     "block_at_registration": 8368267,
+     "pruning_score": null
+    },
+    {
+     "uid": 153,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4821727,
+     "block_at_registration": 7930429,
+     "pruning_score": null
+    },
+    {
+     "uid": 154,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4834249,
+     "block_at_registration": 7937136,
+     "pruning_score": null
+    },
+    {
+     "uid": 155,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9123244,
+     "block_at_registration": 9123244,
+     "pruning_score": null
+    },
+    {
+     "uid": 156,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4838595,
+     "block_at_registration": 8030390,
+     "pruning_score": null
+    },
+    {
+     "uid": 157,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4838599,
+     "block_at_registration": 7937135,
+     "pruning_score": null
+    },
+    {
+     "uid": 159,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8322436,
+     "block_at_registration": 8322436,
+     "pruning_score": null
+    },
+    {
+     "uid": 160,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491619,
+     "block_at_registration": 9491619,
+     "pruning_score": null
+    },
+    {
+     "uid": 161,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8037060,
+     "block_at_registration": 8037060,
+     "pruning_score": null
+    },
+    {
+     "uid": 162,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9021680,
+     "block_at_registration": 9021680,
+     "pruning_score": null
+    },
+    {
+     "uid": 163,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8212129,
+     "block_at_registration": 8212129,
+     "pruning_score": null
+    },
+    {
+     "uid": 164,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8139663,
+     "block_at_registration": 8139663,
+     "pruning_score": null
+    },
+    {
+     "uid": 165,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4841978,
+     "block_at_registration": 7968977,
+     "pruning_score": null
+    },
+    {
+     "uid": 166,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491711,
+     "block_at_registration": 9491711,
+     "pruning_score": null
+    },
+    {
+     "uid": 167,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4842299,
+     "block_at_registration": 7925684,
+     "pruning_score": null
+    },
+    {
+     "uid": 168,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8575688,
+     "block_at_registration": 8575688,
+     "pruning_score": null
+    },
+    {
+     "uid": 169,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4842633,
+     "block_at_registration": 7964580,
+     "pruning_score": null
+    },
+    {
+     "uid": 170,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4842690,
+     "block_at_registration": 7958981,
+     "pruning_score": null
+    },
+    {
+     "uid": 171,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8404813,
+     "block_at_registration": 8404813,
+     "pruning_score": null
+    },
+    {
+     "uid": 172,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9434516,
+     "block_at_registration": 9434516,
+     "pruning_score": null
+    },
+    {
+     "uid": 173,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8726089,
+     "block_at_registration": 8726089,
+     "pruning_score": null
+    },
+    {
+     "uid": 174,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4843781,
+     "block_at_registration": 7969711,
+     "pruning_score": null
+    },
+    {
+     "uid": 175,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8398488,
+     "block_at_registration": 8398488,
+     "pruning_score": null
+    },
+    {
+     "uid": 176,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4845386,
+     "block_at_registration": 8022755,
+     "pruning_score": null
+    },
+    {
+     "uid": 177,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8888399,
+     "block_at_registration": 8888399,
+     "pruning_score": null
+    },
+    {
+     "uid": 178,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4846297,
+     "block_at_registration": 8011324,
+     "pruning_score": null
+    },
+    {
+     "uid": 179,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8527992,
+     "block_at_registration": 8527992,
+     "pruning_score": null
+    },
+    {
+     "uid": 180,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8660012,
+     "block_at_registration": 8660012,
+     "pruning_score": null
+    },
+    {
+     "uid": 181,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8709658,
+     "block_at_registration": 8709658,
+     "pruning_score": null
+    },
+    {
+     "uid": 182,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491627,
+     "block_at_registration": 9491627,
+     "pruning_score": null
+    },
+    {
+     "uid": 183,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8212135,
+     "block_at_registration": 8212135,
+     "pruning_score": null
+    },
+    {
+     "uid": 184,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8783701,
+     "block_at_registration": 8783701,
+     "pruning_score": null
+    },
+    {
+     "uid": 185,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8807126,
+     "block_at_registration": 8807126,
+     "pruning_score": null
+    },
+    {
+     "uid": 186,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8425777,
+     "block_at_registration": 8425777,
+     "pruning_score": null
+    },
+    {
+     "uid": 187,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8660016,
+     "block_at_registration": 8660016,
+     "pruning_score": null
+    },
+    {
+     "uid": 188,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9529455,
+     "block_at_registration": 9529455,
+     "pruning_score": null
+    },
+    {
+     "uid": 189,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4859715,
+     "block_at_registration": 7930439,
+     "pruning_score": null
+    },
+    {
+     "uid": 190,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9552157,
+     "block_at_registration": 9552157,
+     "pruning_score": null
+    },
+    {
+     "uid": 191,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8212155,
+     "block_at_registration": 8212155,
+     "pruning_score": null
+    },
+    {
+     "uid": 192,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8807088,
+     "block_at_registration": 8807088,
+     "pruning_score": null
+    },
+    {
+     "uid": 193,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8094626,
+     "block_at_registration": 8094626,
+     "pruning_score": null
+    },
+    {
+     "uid": 195,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8073946,
+     "block_at_registration": 8073946,
+     "pruning_score": null
+    },
+    {
+     "uid": 196,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4883011,
+     "block_at_registration": 7925905,
+     "pruning_score": null
+    },
+    {
+     "uid": 197,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8440014,
+     "block_at_registration": 8440014,
+     "pruning_score": null
+    },
+    {
+     "uid": 198,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4886397,
+     "block_at_registration": 7928102,
+     "pruning_score": null
+    },
+    {
+     "uid": 199,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491691,
+     "block_at_registration": 9491691,
+     "pruning_score": null
+    },
+    {
+     "uid": 200,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8048290,
+     "block_at_registration": 8048290,
+     "pruning_score": null
+    },
+    {
+     "uid": 201,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4893804,
+     "block_at_registration": 7930450,
+     "pruning_score": null
+    },
+    {
+     "uid": 202,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491699,
+     "block_at_registration": 9491699,
+     "pruning_score": null
+    },
+    {
+     "uid": 203,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8731150,
+     "block_at_registration": 8731150,
+     "pruning_score": null
+    },
+    {
+     "uid": 204,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8737050,
+     "block_at_registration": 8737050,
+     "pruning_score": null
+    },
+    {
+     "uid": 205,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9727594,
+     "block_at_registration": 7665200,
+     "pruning_score": null
+    },
+    {
+     "uid": 206,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8439353,
+     "block_at_registration": 8439353,
+     "pruning_score": null
+    },
+    {
+     "uid": 207,
+     "incentive": 0.187045,
+     "emission": 27.609198,
+     "consensus": 0.187045,
+     "last_update": 4894545,
+     "block_at_registration": 6613911,
+     "pruning_score": null
+    },
+    {
+     "uid": 208,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4894897,
+     "block_at_registration": 8023661,
+     "pruning_score": null
+    },
+    {
+     "uid": 209,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4897242,
+     "block_at_registration": 7954735,
+     "pruning_score": null
+    },
+    {
+     "uid": 210,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8088462,
+     "block_at_registration": 8088462,
+     "pruning_score": null
+    },
+    {
+     "uid": 211,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8309721,
+     "block_at_registration": 8309721,
+     "pruning_score": null
+    },
+    {
+     "uid": 212,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491707,
+     "block_at_registration": 9491707,
+     "pruning_score": null
+    },
+    {
+     "uid": 213,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8199944,
+     "block_at_registration": 8199944,
+     "pruning_score": null
+    },
+    {
+     "uid": 214,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8356077,
+     "block_at_registration": 8356077,
+     "pruning_score": null
+    },
+    {
+     "uid": 215,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8400067,
+     "block_at_registration": 8400067,
+     "pruning_score": null
+    },
+    {
+     "uid": 216,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8061975,
+     "block_at_registration": 8061975,
+     "pruning_score": null
+    },
+    {
+     "uid": 217,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9538686,
+     "block_at_registration": 9538686,
+     "pruning_score": null
+    },
+    {
+     "uid": 218,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491607,
+     "block_at_registration": 9491607,
+     "pruning_score": null
+    },
+    {
+     "uid": 219,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8621976,
+     "block_at_registration": 8621976,
+     "pruning_score": null
+    },
+    {
+     "uid": 221,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8347776,
+     "block_at_registration": 8347776,
+     "pruning_score": null
+    },
+    {
+     "uid": 222,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4898859,
+     "block_at_registration": 7935287,
+     "pruning_score": null
+    },
+    {
+     "uid": 223,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9282119,
+     "block_at_registration": 9282119,
+     "pruning_score": null
+    },
+    {
+     "uid": 224,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8434327,
+     "block_at_registration": 8434327,
+     "pruning_score": null
+    },
+    {
+     "uid": 226,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4899577,
+     "block_at_registration": 7942123,
+     "pruning_score": null
+    },
+    {
+     "uid": 227,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8193133,
+     "block_at_registration": 8193133,
+     "pruning_score": null
+    },
+    {
+     "uid": 229,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9129811,
+     "block_at_registration": 9129811,
+     "pruning_score": null
+    },
+    {
+     "uid": 230,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8737447,
+     "block_at_registration": 8737447,
+     "pruning_score": null
+    },
+    {
+     "uid": 231,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4900563,
+     "block_at_registration": 7947321,
+     "pruning_score": null
+    },
+    {
+     "uid": 232,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491615,
+     "block_at_registration": 9491615,
+     "pruning_score": null
+    },
+    {
+     "uid": 233,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8356074,
+     "block_at_registration": 8356074,
+     "pruning_score": null
+    },
+    {
+     "uid": 235,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9140873,
+     "block_at_registration": 9140873,
+     "pruning_score": null
+    },
+    {
+     "uid": 236,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8405511,
+     "block_at_registration": 8405511,
+     "pruning_score": null
+    },
+    {
+     "uid": 237,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491623,
+     "block_at_registration": 9491623,
+     "pruning_score": null
+    },
+    {
+     "uid": 238,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491639,
+     "block_at_registration": 9491639,
+     "pruning_score": null
+    },
+    {
+     "uid": 239,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8517307,
+     "block_at_registration": 8517307,
+     "pruning_score": null
+    },
+    {
+     "uid": 240,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4903912,
+     "block_at_registration": 7923410,
+     "pruning_score": null
+    },
+    {
+     "uid": 241,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8516740,
+     "block_at_registration": 8516740,
+     "pruning_score": null
+    },
+    {
+     "uid": 242,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9491426,
+     "block_at_registration": 9491426,
+     "pruning_score": null
+    },
+    {
+     "uid": 243,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8739065,
+     "block_at_registration": 8739065,
+     "pruning_score": null
+    },
+    {
+     "uid": 244,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8199856,
+     "block_at_registration": 8199856,
+     "pruning_score": null
+    },
+    {
+     "uid": 245,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8571800,
+     "block_at_registration": 8571800,
+     "pruning_score": null
+    },
+    {
+     "uid": 246,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8719270,
+     "block_at_registration": 8719270,
+     "pruning_score": null
+    },
+    {
+     "uid": 247,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8613858,
+     "block_at_registration": 8613858,
+     "pruning_score": null
+    },
+    {
+     "uid": 248,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8540871,
+     "block_at_registration": 8540871,
+     "pruning_score": null
+    },
+    {
+     "uid": 249,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9384930,
+     "block_at_registration": 9384930,
+     "pruning_score": null
+    },
+    {
+     "uid": 250,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 8063585,
+     "block_at_registration": 8063585,
+     "pruning_score": null
+    },
+    {
+     "uid": 251,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4905344,
+     "block_at_registration": 7918355,
+     "pruning_score": null
+    },
+    {
+     "uid": 253,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 9369467,
+     "block_at_registration": 9369467,
+     "pruning_score": null
+    },
+    {
+     "uid": 255,
+     "incentive": 0,
+     "emission": 0,
+     "consensus": 0,
+     "last_update": 4905709,
+     "block_at_registration": 7989098,
+     "pruning_score": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+$ python3 examples/finney_uid_health_dry_run.py 
+source=bundled snapshot network=finney block=9774413 captured_at_utc=2026-12-21T23:56:56+00:00
+subnet=1 (Apex) miner_uids=245 miner_uids_with_incentive>0=3
+checked public miner uid=231 incentive=0.19791 emission=8.033485 consensus=0.198291 blocks_since_last_update=211005
+mapped record fed to the watchdog (a threshold breach is written to the configurable 'local_check_problem' field, which the output-check breaker treats as a stop condition):
+{"ts_utc": "2026-12-21T23:56:56+00:00", "task_id": "finney-1-uid-231-block-9774413", "submission_status": "submitted_valid", "submission_sha256": "onchain", "local_check_problem": null}
+--- watchdog.py --once --dry-run output ---
+{"action": "continue", "reason": null}
+--- exit code 0 ---
+state.json:
+{
+  "updated_utc": "2026-12-21T23:58:44+00:00",
+  "service_name": "example-miner-sn1-uid231",
+  "balance": null,
+  "start_balance": null,
+  "service_active": null,
+  "stop_reason": null,
+  "dry_run": true,
+  "completed_tasks": 1,
+  "submissions_in_window": 1,
+  "metrics_in_window": 0,
+  "consecutive_errors": 0
+}
+exit=0
+
+$ python3 examples/finney_uid_health_dry_run.py --netuid 1 --uid 67
+source=bundled snapshot network=finney block=9774413 captured_at_utc=2026-12-21T23:56:56+00:00
+subnet=1 (Apex) miner_uids=245 miner_uids_with_incentive>0=3
+checked public miner uid=67 incentive=0 emission=0 consensus=0 blocks_since_last_update=326188
+mapped record fed to the watchdog (a threshold breach is written to the configurable 'local_check_problem' field, which the output-check breaker treats as a stop condition):
+{"ts_utc": "2026-12-21T23:56:56+00:00", "task_id": "finney-1-uid-67-block-9774413", "submission_status": "submitted_valid", "submission_sha256": "onchain", "local_check_problem": "incentive=0 <= 0.0"}
+--- watchdog.py --once --dry-run output ---
+2026-12-21T23:58:45+00:00 dry_run: would run ['systemctl', 'stop', 'example-miner-sn1-uid67']
+2026-12-21T23:58:45+00:00 HARD STOP: corrupt_or_unvalidated_output: local_check_problem=incentive=0 <= 0.0
+{"action": "stopped", "reason": "corrupt_or_unvalidated_output: local_check_problem=incentive=0 <= 0.0"}
+--- exit code 2 ---
+state.json:
+{
+  "updated_utc": "2026-12-21T23:58:45+00:00",
+  "service_name": "example-miner-sn1-uid67",
+  "balance": null,
+  "start_balance": null,
+  "service_active": null,
+  "stop_reason": "corrupt_or_unvalidated_output: local_check_problem=incentive=0 <= 0.0",
+  "dry_run": true,
+  "completed_tasks": 1,
+  "submissions_in_window": 1,
+  "metrics_in_window": 0,
+  "offending_task_id": "finney-1-uid-67-block-9774413",
+  "stop_command_ok": true,
+  "stopped_utc": "2026-12-21T23:58:45+00:00"
+}
+exit=2
+

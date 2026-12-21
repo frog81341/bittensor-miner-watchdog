@@ -1,0 +1,88 @@
+name: Managed setup / monitoring inquiry
+description: Ask about the optional $250 USDC setup or $150/month USDC managed monitoring. The free MIT code needs no inquiry.
+title: "[inquiry] watchdog setup for SN<netuid>"
+labels: ["inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest. This form is public, so **do not paste API keys, webhook URLs, wallet keys, seed phrases, IP addresses, or hotkeys**.
+        We never ask for keys or wallet access. Scope and payment details (USDC on Base) are shared by email only after the scope is confirmed. No outcome (rewards, uptime, savings) is guaranteed.
+        Prefer private contact? Email **frog3688@proton.me** (Frog Builds).
+  - type: dropdown
+    id: offer
+    attributes:
+      label: What are you interested in?
+      options:
+        - Free OSS only - technical question
+        - Managed setup ($250 USDC, one-time)
+        - Managed monthly monitoring ($150/month USDC)
+        - Setup + monthly monitoring
+        - Not sure yet
+    validations:
+      required: true
+  - type: input
+    id: subnet
+    attributes:
+      label: Subnet(s)
+      description: Netuid(s) you mine on, e.g. SN1, SN51
+      placeholder: "SN1"
+    validations:
+      required: true
+  - type: input
+    id: uid_count
+    attributes:
+      label: Number of miner UIDs / hosts
+      placeholder: "e.g. 2 UIDs on 1 host"
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Paid API / inference provider (if any)
+      description: Provider name only. Do not include keys.
+      placeholder: "e.g. OpenRouter, Chutes, DeepSeek, none"
+  - type: checkboxes
+    id: protections
+    attributes:
+      label: Which protections matter most?
+      options:
+        - label: API spend cap / balance floor
+        - label: Sudden balance-drop detection
+        - label: Crash-loop (systemd restart) breaker
+        - label: Consecutive errors / timeouts
+        - label: Corrupt or unvalidated submissions
+        - label: On-chain UID incentive / emission checks
+  - type: dropdown
+    id: alert_channel
+    attributes:
+      label: Alert channel preference
+      options:
+        - Discord webhook
+        - Slack webhook
+        - Generic JSON webhook
+        - Log / state file only
+        - Other (describe below)
+    validations:
+      required: true
+  - type: dropdown
+    id: timeline
+    attributes:
+      label: Timeline
+      options:
+        - As soon as possible
+        - Within 1 week
+        - Within 1 month
+        - Just evaluating
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Current problem or context (optional)
+      description: e.g. log format, how the miner runs (systemd / pm2 / docker), past incidents. No secrets.
+  - type: input
+    id: contact
+    attributes:
+      label: Preferred reply contact (optional)
+      description: GitHub is fine. If you prefer email, give an address you are comfortable making public, or email us directly.
