@@ -76,8 +76,12 @@ The code is free and MIT-licensed. If you would rather have it installed, tuned 
 | **Managed monthly monitoring** | **$150 / month USDC** (prepaid) | Watchdog health checks, alert triage, threshold tuning after provider price or model changes, monthly summary of stops / spend / failures |
 
 - Provider: **Frog Builds** — contact **frog3688@proton.me**
-- Payment: USDC on Base (prepaid). No keys, wallets or API credentials are ever requested; setup is done with you or with access you choose to grant.
+- Payment: USDC on Base (prepaid). Invoicing opens once a dedicated business receiving wallet is set up; the payment address is shared directly by email. No keys, wallets or API credentials are ever requested; setup is done with you or with access you choose to grant.
 - No guarantee of mining rewards or ranking; the service is about cost control and failure containment.
+
+## Related
+
+- [Bittensor on-chain diagnostic samples](https://github.com/frog81341/bittensor-diagnostics-samples) — free, reproducible BetaBasket slippage and emission-gate diagnostics for validators and subnet teams.
 
 ## License
 
