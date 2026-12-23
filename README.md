@@ -112,6 +112,14 @@ watchdog watches your miner's logs, systemd unit and API balance; it does not po
 On-chain values change every block, and a zero incentive has many possible causes, so treat this purely as a
 formatting demo, not a diagnosis of any UID.
 
+## Guide: immunity, pruning and deregistration risk
+
+**[docs/IMMUNITY_AND_DEREGISTRATION_GUIDE.md](docs/IMMUNITY_AND_DEREGISTRATION_GUIDE.md)** explains how subnet immunity and
+pruning decide which miner UID is deregistered, with a public SN5 Finney case (72 h immunity; non-immune survival floor
+incentive 0.002319; a bottom-ranked UID replaced about 21 minutes after immunity ended). It includes a checklist for
+catching a drop below the survival floor **before** immunity expires, using
+`examples/finney_uid_health_dry_run.py --min-incentive <floor>`.
+
 ## Free OSS vs Managed Setup vs Monthly Monitoring
 
 The code is free and MIT-licensed; everything below the free column is optional.
